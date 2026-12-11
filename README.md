@@ -81,4 +81,4 @@ Los datos se serializan para distinguir espacios y saltos de línea. Las claves 
 
 Los escenarios están en `features/`; sus steps y fixtures, en `tests/`. Las tareas de edición están en `src/application/tasks/`, la interacción con el navegador en `src/infrastructure/ui/` y el algoritmo en `src/domain/text/`. Allure se integra desde soporte, sin dependencias en el dominio. Las [convenciones](docs/conventions.md) describen los límites entre carpetas.
 
-El [repositorio de entrega](https://github.com/arevaloali/Farmmatodo) contiene el proyecto. El workflow de GitHub instala desde el lockfile, ejecuta controles y pruebas, y conserva los reportes como artefactos. Su resultado debe comprobarse en la pestaña Actions; una ejecución local aprobada no acredita el resultado remoto.
+El [repositorio de entrega](https://github.com/arevaloali/Farmmatodo) contiene el proyecto y sus instrucciones de ejecución. La verificación se ejecuta localmente con los comandos descritos en este README.

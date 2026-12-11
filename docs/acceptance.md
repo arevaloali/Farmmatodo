@@ -25,6 +25,6 @@ La exploración cubrió búsqueda sin resultados, listado, detalle de producto y
 
 ## Límites de la entrega
 
-Las pruebas se ejecutaron localmente con Chromium y Node 24.24.0. También se comprobó la reproducción desde una instalación limpia. El repositorio de entrega incluye un workflow; su ejecución remota debe comprobarse en Actions.
+Las pruebas se ejecutaron localmente con Chromium y Node 24.24.0. También se comprobó la reproducción desde una instalación limpia. La verificación documentada corresponde a una ejecución local reproducible con los comandos del README.
 
 Las evidencias exploratorias corresponden a las fechas que indican sus documentos. Los sitios pueden cambiar después de la captura. El alcance de la validación está descrito en [alcance.md](alcance.md).
