@@ -1,0 +1,39 @@
+{
+  "title": "WF-07 — Imprimir el histograma del archivo UTF-8",
+  "area": "Contador — CLI",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:42.056Z",
+    "Inicio Colombia": "11/12/2026, 4:25:42 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "integration",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "No aplica: prueba local",
+    "Navegador": "No aplica: prueba local",
+    "Viewport": "No aplica: prueba local",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Leer el archivo y comprobar la salida completa",
+      "input": {
+        "archivo": "fixtures/text/example.txt",
+        "texto": "farmatodo farmatodo farmatodo farmatodo farmatodo cuida cuida tu salud\nfarmatodo cuida toda tu salud"
+      },
+      "expected": {
+        "codigoSalida": 0,
+        "error": "",
+        "errorProceso": null,
+        "salida": "14 words\n99 characters\nfarmatodo: 6\ncuida: 3\nsalud: 2\ntu: 2\ntoda: 1\n"
+      },
+      "actual": {
+        "codigoSalida": 0,
+        "salida": "14 words\n99 characters\nfarmatodo: 6\ncuida: 3\nsalud: 2\ntu: 2\ntoda: 1\n",
+        "error": "",
+        "errorProceso": null
+      },
+      "status": "aprobado"
+    }
+  ]
+}

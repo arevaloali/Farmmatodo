@@ -1,0 +1,18 @@
+{
+  "scenarios": 3,
+  "attempts": 3,
+  "statusCounts": {
+    "failed": 1,
+    "broken": 1,
+    "skipped": 1
+  },
+  "attachmentCount": 11,
+  "nativeStats": {
+    "startTime": "2026-12-11T21:25:43.742Z",
+    "duration": 2798.8700000000003,
+    "expected": 0,
+    "skipped": 1,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

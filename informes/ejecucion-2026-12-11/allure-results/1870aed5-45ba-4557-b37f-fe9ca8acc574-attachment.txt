@@ -1,0 +1,6 @@
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Entrada recibida: "zapato oso ñandú nube avión"
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Resultado esperado: [{"word":"avión","count":1},{"word":"nube","count":1},{"word":"ñandú","count":1},{"word":"oso","count":1},{"word":"zapato","count":1}]
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Resultado obtenido: [{"word":"avión","count":1},{"word":"nube","count":1},{"word":"ñandú","count":1},{"word":"oso","count":1},{"word":"zapato","count":1}]
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Entrada recibida: "avión nube ñandú oso zapato"
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Resultado esperado: [{"word":"avión","count":1},{"word":"nube","count":1},{"word":"ñandú","count":1},{"word":"oso","count":1},{"word":"zapato","count":1}]
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Resultado obtenido: [{"word":"avión","count":1},{"word":"nube","count":1},{"word":"ñandú","count":1},{"word":"oso","count":1},{"word":"zapato","count":1}]

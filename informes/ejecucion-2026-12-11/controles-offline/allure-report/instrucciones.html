@@ -1,0 +1,190 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Instrucciones y contrato del algoritmo</title><style>:root {
+  --navy: #001e62;
+  --blue: #418fde;
+  --pale: #e4f2ff;
+  --paper: #fff;
+  --page: #f8f8f8;
+  --ink: #212529;
+}
+body {
+  margin: 0 auto;
+  padding: 24px 28px 40px;
+  max-width: 1120px;
+  color: var(--ink);
+  background: var(--page);
+  font:
+    15px/1.55 Helvetica,
+    Arial,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.3;
+  font-weight: 600;
+}
+h1,
+.case-heading {
+  margin: 0 0 26px;
+  padding: 20px 24px;
+  color: #fff;
+  background: var(--navy);
+  font-size: 24px;
+  border-bottom: 4px solid var(--blue);
+}
+h2 {
+  margin: 30px 0 14px;
+  color: var(--navy);
+  font-size: 21px;
+}
+h3 {
+  margin: 24px 0 12px;
+  padding-left: 12px;
+  color: var(--navy);
+  border-left: 4px solid var(--blue);
+  font-size: 18px;
+}
+h4 {
+  margin: 18px 0 8px;
+  color: var(--navy);
+  font-size: 15px;
+}
+p {
+  max-width: 100ch;
+  margin: 10px 0 16px;
+}
+a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: #225f9c;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 24px;
+  font-size: 14px;
+}
+th,
+td {
+  padding: 10px 13px;
+  border-bottom: 1px solid #dce2eb;
+  vertical-align: top;
+  text-align: left;
+}
+thead th {
+  color: var(--navy);
+  background: var(--pale);
+  font-weight: 600;
+  border-top: 1px solid #dce2eb;
+}
+tbody tr {
+  background: var(--paper);
+}
+tbody th {
+  font-weight: 500;
+  min-width: 110px;
+}
+pre,
+code {
+  font:
+    12px/1.5 ui-monospace,
+    SFMono-Regular,
+    Consolas,
+    monospace;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+details {
+  margin: 20px 0;
+  padding: 12px 16px;
+  border: 1px solid #dce2eb;
+  border-radius: 6px;
+  background: var(--paper);
+}
+summary {
+  color: var(--navy);
+  cursor: pointer;
+  font-weight: 600;
+}
+[data-difference='true'] {
+  background: #fff0f0;
+  border-left: 4px solid #b00020;
+}
+[data-difference='true'] strong {
+  color: #9d001d;
+}
+@media (max-width: 700px) {
+  body {
+    padding: 16px 12px 24px;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+  h1,
+  .case-heading {
+    padding: 16px;
+    font-size: 21px;
+  }
+}
+@media print {
+  body {
+    margin: 0;
+    max-width: none;
+    background: #fff;
+  }
+  a {
+    color: inherit;
+  }
+  tr {
+    break-inside: avoid;
+  }
+}
+
+.report-brand {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: white;
+  padding: 18px 24px;
+  border: 1px solid #dce2eb;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.report-brand img {
+  max-width: 100%;
+  height: auto;
+}
+.report-brand p {
+  margin: 0;
+  font-size: 13px;
+  color: #46546a;
+}
+nav {
+  margin: 12px 0 24px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+</style><body><header class="report-brand"><img src="farmatodo-logo.svg" alt="Farmatodo" width="180" height="35"><p>Prueba técnica QA · Alix Arevalo<br>Documento de evaluación, no es un informe oficial de Farmatodo.</p></header><nav aria-label="Informes"><a href="index.html">Resultados Allure</a> · <a href="../terminal.log">Trazas de terminal</a> · <a href="requisitos.html">Matriz de requisitos</a> · <a href="entregables.html">Hallazgos y evidencias</a> · <a href="revision.html">Revisión técnica</a></nav><h1>Instrucciones y contrato del algoritmo</h1><h2 id="prueba-qa-farmatodo">Prueba QA — Farmatodo</h2><p>Responsable de la entrega: Alix Arevalo.</p><p>El proyecto contiene la suite de WordCounter, un contador de palabras por consola y los informes de fallas y UX. Está escrito en TypeScript y se ejecuta con Node 24.24.0.</p><h3 id="ejecutar">Ejecutar</h3><pre><code>nvm install
+nvm use
+npm ci
+npx playwright install chromium
+npm run check
+npm run harness -- all
+npm run count -- fixtures/text/example.txt</code></pre><p>En Linux, instalar el navegador con <code>npx playwright install --with-deps chromium</code>.</p><p>La suite tiene 21 casos: 12 web, 6 de dominio y 3 de integración del CLI. Cada ejecución del arnés guarda sus resultados en <code>reports/&lt;fecha-UTC&gt;/</code>. Para revisar Allure, abrir <code>allure-report/index.html</code>; el archivo <code>entregables.html</code> reúne los informes exploratorios y enlaza sus evidencias.</p><p>Otros comandos:</p><table><thead><tr><th>Comando</th><th>Uso</th></tr></thead><tbody><tr><td><code>npm run harness -- unit</code></td><td>Pruebas del contador</td></tr><tr><td><code>npm run harness -- integration</code></td><td>Lectura de archivos y salida del CLI</td></tr><tr><td><code>npm run harness -- web</code></td><td>Escenarios Gherkin de WordCounter</td></tr><tr><td><code>npm run test:smoke</code></td><td>Casos básicos de la web</td></tr><tr><td><code>npm run test:tooling</code></td><td>Comprobaciones del arnés y del reporte</td></tr><tr><td><code>npm run test:failure-paths</code></td><td>Aserción fallida, timeout y omisión deliberados</td></tr></tbody></table><p>El último comando valida el tratamiento de errores; sus fallos se provocan a propósito y no se cuentan como defectos del producto. Los controles de soporte tienen 43 pruebas, separadas de los 21 casos funcionales.</p><h3 id="qu-se-comprueba">Qué se comprueba</h3><p>WordCounter se prueba con un contexto nuevo por escenario y con sus opciones predeterminadas. Los resultados esperados están escritos en los escenarios; no los calcula el contador propio. Se cubren texto vacío, espacios, puntuación, tildes, saltos de línea, edición, palabras comunes y orden de frecuencias. Los casos de ranking evitan empates porque la prueba no define cómo debe resolverlos la web.</p><p>El CLI lee UTF-8. Agrupa sin distinguir mayúsculas, conserva tildes y separa palabras por espacios, signos y símbolos. Normaliza las palabras a NFC y cuenta los caracteres del texto original como puntos de código Unicode: incluye espacios y tabulaciones, y excluye CR y LF. El desempate usa orden alfabético español.</p><p>El ejemplo del enunciado debe producir:</p><pre><code>14 words
+99 characters
+farmatodo: 6
+cuida: 3
+salud: 2
+tu: 2
+toda: 1</code></pre><p>Para n caracteres y u palabras distintas, el recorrido cuesta O(n) y la ordenación O(u log u) comparaciones. Si cada comparación requiere hasta L caracteres, el total es O(n + u log u · L). La memoria es O(n + u), incluido el texto normalizado.</p><h3 id="resultados-y-evidencias">Resultados y evidencias</h3><p>Cada ejecución conserva su resumen y su auditoría en un directorio propio. La página LEEME.html del paquete enlaza los resultados, la matriz de requisitos y las evidencias de esa ejecución.</p><p>Los casos muestran entrada, esperado y obtenido. Cuando hay diferencias, se indica el campo y se marca la fila. Los adjuntos HTML y JSON conservan los datos; las capturas y trazas se guardan al fallar. La auditoría compara casos, proyectos, intentos, errores y archivos mediante SHA-256.</p><p>Las 9 evidencias exploratorias incluidas conservan su fecha de captura. No son capturas nuevas de cada ejecución funcional. El paquete puede revisarse desde una carpeta extraída, sin depender de rutas del equipo original.</p><h3 id="entregables">Entregables</h3><ul><li>[Reporte de WordCounter](docs/hallazgo-wordcounter.md).</li><li>[Tres hallazgos UX de Farmatodo](docs/revision-ux-farmatodo.md).</li><li>[Relación con los requisitos del PDF](docs/acceptance.md).</li><li>[Guía del reporte Allure](docs/allure-review-guide.md).</li><li>[Alcance y límites de la entrega](docs/alcance.md).</li></ul><h3 id="trazas-en-terminal">Trazas en terminal</h3><p>La ejecución muestra el inicio de cada caso, los pasos de preparación y prueba, los datos recibidos, el esperado y el obtenido. Cada línea incluye hora UTC, proyecto, caso, intento y trabajador; los pasos y el cierre indican su duración. Los errores conservan el diagnóstico del runner y el paso que falló, incluso si no se llegó a una comparación.</p><p>Los niveles se identifican por texto y color: INICIO/RESUMEN en cian, PASO en azul, DATOS en gris, OK en verde, AVISO en amarillo y ERROR en rojo. En una terminal compatible el color es automático; en CI o al redirigir la salida se usa texto plano. <code>NO_COLOR=1</code> desactiva el color y <code>FORCE_COLOR=1</code> lo fuerza. El archivo <code>terminal.log</code> de cada ejecución siempre se guarda sin ANSI y está enlazado desde el reporte.</p><p>Los datos se serializan para distinguir espacios y saltos de línea. Las claves de credenciales se ocultan; las vistas mayores de 6000 caracteres se abrevian con aviso. Los adjuntos JSON del caso conservan los datos del ejercicio completos. Las trazas pertenecen al soporte de pruebas: no modifican la salida del CLI ni añaden dependencias al dominio.</p><h3 id="organizaci-n">Organización</h3><p>Los escenarios están en <code>features/</code>; sus steps y fixtures, en <code>tests/</code>. Las tareas de edición están en <code>src/application/tasks/</code>, la interacción con el navegador en <code>src/infrastructure/ui/</code> y el algoritmo en <code>src/domain/text/</code>. Allure se integra desde soporte, sin dependencias en el dominio. Las [convenciones](docs/conventions.md) describen los límites entre carpetas.</p><p>El [repositorio de entrega](https://github.com/arevaloali/Farmmatodo) contiene el proyecto. El workflow de GitHub instala desde el lockfile, ejecuta controles y pruebas, y conserva los reportes como artefactos. Su resultado debe comprobarse en la pestaña Actions; una ejecución local aprobada no acredita el resultado remoto.</p><p></p></body></html>

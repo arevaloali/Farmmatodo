@@ -1,0 +1,14 @@
+{
+  "started": "2026-12-11T21:25:43.026Z",
+  "command": [
+    "npx",
+    "--no-install",
+    "playwright",
+    "test",
+    "--config=playwright.control.config.ts"
+  ],
+  "node": "v24.24.0",
+  "platform": "darwin",
+  "revision": null,
+  "scope": "control"
+}

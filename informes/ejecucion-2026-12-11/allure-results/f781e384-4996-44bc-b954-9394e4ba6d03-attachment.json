@@ -1,0 +1,46 @@
+{
+  "title": "WF-09 — Informar archivo inexistente sin salida parcial",
+  "area": "Contador — CLI",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:42.235Z",
+    "Inicio Colombia": "11/12/2026, 4:25:42 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "integration",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "No aplica: prueba local",
+    "Navegador": "No aplica: prueba local",
+    "Viewport": "No aplica: prueba local",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Rechazar archivo ausente y conservar el diagnóstico",
+      "input": {
+        "archivo": "fixtures/text/does-not-exist.txt"
+      },
+      "expected": {
+        "codigoSalida": 1,
+        "salida": "",
+        "errorProceso": null,
+        "error": "Debe contener «No se pudo leer el archivo UTF-8:» y «ENOENT»; no se exige una ruta absoluta fija."
+      },
+      "actual": {
+        "codigoSalida": 1,
+        "salida": "",
+        "error": "No se pudo leer el archivo UTF-8: ENOENT: no such file or directory, open '/Users/alixarevalo/BTC_YOUTUBE/farmatodo-entrega/fixtures/text/does-not-exist.txt'\n",
+        "errorProceso": null
+      },
+      "status": "aprobado",
+      "criteria": {
+        "error": {
+          "containsAll": [
+            "No se pudo leer el archivo UTF-8:",
+            "ENOENT"
+          ]
+        }
+      }
+    }
+  ]
+}

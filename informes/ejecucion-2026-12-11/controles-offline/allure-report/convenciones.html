@@ -1,0 +1,189 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Convenciones y supuestos</title><style>:root {
+  --navy: #001e62;
+  --blue: #418fde;
+  --pale: #e4f2ff;
+  --paper: #fff;
+  --page: #f8f8f8;
+  --ink: #212529;
+}
+body {
+  margin: 0 auto;
+  padding: 24px 28px 40px;
+  max-width: 1120px;
+  color: var(--ink);
+  background: var(--page);
+  font:
+    15px/1.55 Helvetica,
+    Arial,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.3;
+  font-weight: 600;
+}
+h1,
+.case-heading {
+  margin: 0 0 26px;
+  padding: 20px 24px;
+  color: #fff;
+  background: var(--navy);
+  font-size: 24px;
+  border-bottom: 4px solid var(--blue);
+}
+h2 {
+  margin: 30px 0 14px;
+  color: var(--navy);
+  font-size: 21px;
+}
+h3 {
+  margin: 24px 0 12px;
+  padding-left: 12px;
+  color: var(--navy);
+  border-left: 4px solid var(--blue);
+  font-size: 18px;
+}
+h4 {
+  margin: 18px 0 8px;
+  color: var(--navy);
+  font-size: 15px;
+}
+p {
+  max-width: 100ch;
+  margin: 10px 0 16px;
+}
+a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: #225f9c;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 24px;
+  font-size: 14px;
+}
+th,
+td {
+  padding: 10px 13px;
+  border-bottom: 1px solid #dce2eb;
+  vertical-align: top;
+  text-align: left;
+}
+thead th {
+  color: var(--navy);
+  background: var(--pale);
+  font-weight: 600;
+  border-top: 1px solid #dce2eb;
+}
+tbody tr {
+  background: var(--paper);
+}
+tbody th {
+  font-weight: 500;
+  min-width: 110px;
+}
+pre,
+code {
+  font:
+    12px/1.5 ui-monospace,
+    SFMono-Regular,
+    Consolas,
+    monospace;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+details {
+  margin: 20px 0;
+  padding: 12px 16px;
+  border: 1px solid #dce2eb;
+  border-radius: 6px;
+  background: var(--paper);
+}
+summary {
+  color: var(--navy);
+  cursor: pointer;
+  font-weight: 600;
+}
+[data-difference='true'] {
+  background: #fff0f0;
+  border-left: 4px solid #b00020;
+}
+[data-difference='true'] strong {
+  color: #9d001d;
+}
+@media (max-width: 700px) {
+  body {
+    padding: 16px 12px 24px;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+  h1,
+  .case-heading {
+    padding: 16px;
+    font-size: 21px;
+  }
+}
+@media print {
+  body {
+    margin: 0;
+    max-width: none;
+    background: #fff;
+  }
+  a {
+    color: inherit;
+  }
+  tr {
+    break-inside: avoid;
+  }
+}
+
+.report-brand {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: white;
+  padding: 18px 24px;
+  border: 1px solid #dce2eb;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.report-brand img {
+  max-width: 100%;
+  height: auto;
+}
+.report-brand p {
+  margin: 0;
+  font-size: 13px;
+  color: #46546a;
+}
+nav {
+  margin: 12px 0 24px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+</style><body><header class="report-brand"><img src="farmatodo-logo.svg" alt="Farmatodo" width="180" height="35"><p>Prueba técnica QA · Alix Arevalo<br>Documento de evaluación, no es un informe oficial de Farmatodo.</p></header><nav aria-label="Informes"><a href="index.html">Resultados Allure</a> · <a href="../terminal.log">Trazas de terminal</a> · <a href="requisitos.html">Matriz de requisitos</a> · <a href="entregables.html">Hallazgos y evidencias</a> · <a href="revision.html">Revisión técnica</a></nav><h1>Convenciones y supuestos</h1><h2 id="convenciones-de-automatizaci-n">Convenciones de automatización</h2><p>Desarrollador: Alix Arevalo.</p><h3 id="organizaci-n">Organización</h3><p>Un archivo feature representa una capacidad de negocio coherente, no un caso individual ni una página técnica. Varios escenarios pueden compartirlo cuando describen esa capacidad. Separar cuando cambian objetivo, vocabulario o precondiciones; no por un número arbitrario de líneas. En este alcance basta <code>features/wordcounter/text-statistics.feature</code>.</p><pre><code>features/wordcounter/                 Comportamiento y Expected legibles
+tests/steps/wordcounter/              Traducción de Gherkin a acciones/aserciones
+tests/support/                       Fixtures por escenario
+src/application/tasks/               Operaciones reutilizadas del usuario
+src/infrastructure/ui/               Selectores, sincronización y aserciones UI
+src/domain/text/                     Algoritmo puro sin navegador ni archivos
+src/cli/                             Entrada/salida del contador
+tests/unit/                          Contratos del dominio
+tests/integration/                   Proceso CLI y filesystem
+tests/tooling/                       Pruebas adversariales del arnés
+tests/control/                       Fallos offline intencionales, separados
+reports/&lt;fecha-UTC&gt;/                  Evidencia de una ejecución</code></pre><p>Las acciones van de steps a tasks y a UI. Las comprobaciones van de steps a aserciones del Page Object para conservar sincronización web-first y selectores centralizados. Las fixtures crean los objetos por escenario sin estado global. Las tareas no contienen Expected ni selectores. El dominio no depende de Playwright; el CLI depende del dominio. La tarea depende del Page Object concreto en este proyecto pequeño; no se presenta como arquitectura hexagonal. Introducir un puerto cuando exista una segunda implementación o una necesidad real de sustitución.</p><h3 id="gherkin-y-etiquetas">Gherkin y etiquetas</h3><p>Idioma español, nombres de escenario con resultado y condición, una acción principal por escenario. Antecedentes solo para abrir el editor en configuración predeterminada. Datos explícitos con tablas para densidad y Doc String para texto multilínea. No se usa Esquema del escenario cuando cada caso verifica una regla distinta. Reemplazo y borrado tienen escenarios separados.</p><p>Etiquetas heredadas <code>@web @wordcounter @regression</code>; <code>@smoke</code> identifica el subconjunto básico. Identificadores únicos <code>@WC-01</code> a <code>@WC-12</code> permiten trazabilidad; WC-06 conserva reemplazo y WC-07 separa borrado del antiguo caso combinado. <code>@boundary</code>, <code>@unicode</code>, <code>@defaults</code> y <code>@ranking</code> seleccionan riesgos concretos. No usar etiquetas de resultado (@passed), fechas o personas. <code>npm run test:smoke</code> selecciona smoke; <code>npm run test:e2e -- --grep @WC-04</code> selecciona un caso. No duplicar escenarios en specs escritos manualmente ni editar <code>.features-gen/</code>.</p><h3 id="naming-y-comentarios">Naming y comentarios</h3><p>Archivos kebab-case; clases e interfaces PascalCase; variables y funciones camelCase. Variables describen intención (<code>expectedKeywords</code>, <code>runDirectory</code>), métodos usan verbos (<code>enterText</code>, <code>expectCounts</code>). Identificadores cortos solo para conceptos inequívocos de alcance mínimo. Los IDs de escenarios son estables; sus títulos explican el comportamiento.</p><p>Comentarios para contratos públicos, Unicode, decisiones y restricciones no evidentes. Evitar narrar instrucciones, repetir nombres o mantener código comentado. TSDoc para funciones cuyo contrato requiere explicación, no para cada getter o step. TODO solo con trabajo concreto y referencia de seguimiento cuando exista. La autoría se registra en package.json y en el historial de cambios; no es necesario repetir firmas en cada archivo.</p><h3 id="evidencia-y-mantenimiento">Evidencia y mantenimiento</h3><p>El arnés genera los tests Gherkin antes de ejecutar la web y detiene la ejecución si falla la generación. Reportes HTML y JSON por corrida conservan estados y errores originales. Un fallo al auditar produce salida no exitosa incluso si el runner terminó bien. La generación y la compilación se informan por separado de las pruebas ejecutadas. Esperados fijos e independientes del contador propio.<br></p></body></html>

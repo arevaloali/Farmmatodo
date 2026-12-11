@@ -1,0 +1,472 @@
+2026-12-11T21:25:41.476Z [INICIO ] [suite] 21 casos descubiertos. Hora UTC. Registro: /Users/alixarevalo/BTC_YOUTUBE/farmatodo-entrega/reports/2026-12-11T21-25-39-972Z/terminal.log
+(node:67519) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-11T21:25:41.676Z [INICIO ] [unit | WF-01 | intento 1 | trabajador 0] WF-01 — Reproducir el ejemplo de 14 palabras y 99 caracteres
+2026-12-11T21:25:41.683Z [PASO   ] [unit | WF-01 | intento 1 | trabajador 0] Preparación del caso
+2026-12-11T21:25:41.701Z [OK     ] [unit | WF-01 | intento 1 | trabajador 0] Preparación del caso (19 ms)
+2026-12-11T21:25:41.701Z [PASO   ] [unit | WF-01 | intento 1 | trabajador 0] Verificar el contenido del archivo de ejemplo
+2026-12-11T21:25:41.702Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Entrada recibida: {"archivo":"fixtures/text/example.txt"}
+2026-12-11T21:25:41.702Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Resultado esperado: "farmatodo farmatodo farmatodo farmatodo farmatodo cuida cuida tu salud\nfarmatodo cuida toda tu salud"
+2026-12-11T21:25:41.702Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Resultado obtenido: "farmatodo farmatodo farmatodo farmatodo farmatodo cuida cuida tu salud\nfarmatodo cuida toda tu salud"
+2026-12-11T21:25:41.703Z [OK     ] [unit | WF-01 | intento 1 | trabajador 0] Verificar el contenido del archivo de ejemplo (2 ms)
+2026-12-11T21:25:41.703Z [PASO   ] [unit | WF-01 | intento 1 | trabajador 0] Contar el texto del ejemplo
+2026-12-11T21:25:41.703Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Entrada recibida: "farmatodo farmatodo farmatodo farmatodo farmatodo cuida cuida tu salud\nfarmatodo cuida toda tu salud"
+2026-12-11T21:25:41.703Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Resultado esperado: {"words":14,"characters":99,"frequencies":[{"word":"farmatodo","count":6},{"word":"cuida","count":3},{"word":"salud","count":2},{"word":"tu","count":2},{"word":"toda","count":1}]}
+2026-12-11T21:25:41.704Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Resultado obtenido: {"words":14,"characters":99,"frequencies":[{"word":"farmatodo","count":6},{"word":"cuida","count":3},{"word":"salud","count":2},{"word":"tu","count":2},{"word":"toda","count":1}]}
+2026-12-11T21:25:41.705Z [OK     ] [unit | WF-01 | intento 1 | trabajador 0] Contar el texto del ejemplo (2 ms)
+2026-12-11T21:25:41.705Z [PASO   ] [unit | WF-01 | intento 1 | trabajador 0] Contar el archivo de ejemplo
+2026-12-11T21:25:41.705Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Entrada recibida: {"archivo":"fixtures/text/example.txt"}
+2026-12-11T21:25:41.705Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Resultado esperado: {"words":14,"characters":99,"frequencies":[{"word":"farmatodo","count":6},{"word":"cuida","count":3},{"word":"salud","count":2},{"word":"tu","count":2},{"word":"toda","count":1}]}
+2026-12-11T21:25:41.705Z [DATOS  ] [unit | WF-01 | intento 1 | trabajador 0] Resultado obtenido: {"words":14,"characters":99,"frequencies":[{"word":"farmatodo","count":6},{"word":"cuida","count":3},{"word":"salud","count":2},{"word":"tu","count":2},{"word":"toda","count":1}]}
+2026-12-11T21:25:41.705Z [OK     ] [unit | WF-01 | intento 1 | trabajador 0] Contar el archivo de ejemplo (0 ms)
+2026-12-11T21:25:41.705Z [PASO   ] [unit | WF-01 | intento 1 | trabajador 0] Limpieza y adjuntos
+2026-12-11T21:25:41.730Z [OK     ] [unit | WF-01 | intento 1 | trabajador 0] Limpieza y adjuntos (4 ms)
+2026-12-11T21:25:41.731Z [OK     ] [unit | WF-01 | intento 1 | trabajador 0] Aprobado (22 ms).
+2026-12-11T21:25:41.744Z [INICIO ] [unit | WF-02 | intento 1 | trabajador 0] WF-02 — Conservar espacios sin producir palabras vacías
+2026-12-11T21:25:41.744Z [PASO   ] [unit | WF-02 | intento 1 | trabajador 0] Preparación del caso
+2026-12-11T21:25:41.745Z [OK     ] [unit | WF-02 | intento 1 | trabajador 0] Preparación del caso (3 ms)
+2026-12-11T21:25:41.745Z [PASO   ] [unit | WF-02 | intento 1 | trabajador 0] Contar una entrada vacía
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Entrada recibida: ""
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Resultado esperado: {"words":0,"characters":0,"frequencies":[]}
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Resultado obtenido: {"words":0,"characters":0,"frequencies":[]}
+2026-12-11T21:25:41.745Z [OK     ] [unit | WF-02 | intento 1 | trabajador 0] Contar una entrada vacía (0 ms)
+2026-12-11T21:25:41.745Z [PASO   ] [unit | WF-02 | intento 1 | trabajador 0] Incluir espacios y tabulaciones, excluir CR/LF
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Entrada recibida: "  \t\r\n"
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Resultado esperado: {"words":0,"characters":3,"frequencies":[]}
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Resultado obtenido: {"words":0,"characters":3,"frequencies":[]}
+2026-12-11T21:25:41.745Z [OK     ] [unit | WF-02 | intento 1 | trabajador 0] Incluir espacios y tabulaciones, excluir CR/LF (1 ms)
+2026-12-11T21:25:41.745Z [PASO   ] [unit | WF-02 | intento 1 | trabajador 0] Limpieza y adjuntos
+2026-12-11T21:25:41.756Z [OK     ] [unit | WF-02 | intento 1 | trabajador 0] Limpieza y adjuntos (2 ms)
+2026-12-11T21:25:41.756Z [OK     ] [unit | WF-02 | intento 1 | trabajador 0] Aprobado (2 ms).
+2026-12-11T21:25:41.762Z [INICIO ] [unit | WF-03 | intento 1 | trabajador 0] WF-03 — Normalizar mayúsculas y Unicode conservando tildes
+2026-12-11T21:25:41.762Z [PASO   ] [unit | WF-03 | intento 1 | trabajador 0] Preparación del caso
+2026-12-11T21:25:41.762Z [OK     ] [unit | WF-03 | intento 1 | trabajador 0] Preparación del caso (3 ms)
+2026-12-11T21:25:41.762Z [PASO   ] [unit | WF-03 | intento 1 | trabajador 0] Agrupar equivalentes canónicos y contar puntos de código
+2026-12-11T21:25:41.720Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Entrada recibida: "ÁRBOL árbol 😀 東京"
+2026-12-11T21:25:41.720Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Resultado esperado: {"words":3,"characters":17,"frequencies":[{"word":"árbol","count":2},{"word":"東京","count":1}]}
+2026-12-11T21:25:41.721Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Resultado obtenido: {"words":3,"characters":17,"frequencies":[{"word":"árbol","count":2},{"word":"東京","count":1}]}
+2026-12-11T21:25:41.762Z [OK     ] [unit | WF-03 | intento 1 | trabajador 0] Agrupar equivalentes canónicos y contar puntos de código (1 ms)
+2026-12-11T21:25:41.763Z [PASO   ] [unit | WF-03 | intento 1 | trabajador 0] Distinguir palabras con tilde
+2026-12-11T21:25:41.721Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Entrada recibida: "SI sí"
+2026-12-11T21:25:41.721Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Resultado esperado: [{"word":"si","count":1},{"word":"sí","count":1}]
+2026-12-11T21:25:41.721Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Resultado obtenido: [{"word":"si","count":1},{"word":"sí","count":1}]
+2026-12-11T21:25:41.763Z [OK     ] [unit | WF-03 | intento 1 | trabajador 0] Distinguir palabras con tilde (0 ms)
+2026-12-11T21:25:41.763Z [PASO   ] [unit | WF-03 | intento 1 | trabajador 0] Limpieza y adjuntos
+2026-12-11T21:25:41.777Z [OK     ] [unit | WF-03 | intento 1 | trabajador 0] Limpieza y adjuntos (2 ms)
+2026-12-11T21:25:41.777Z [OK     ] [unit | WF-03 | intento 1 | trabajador 0] Aprobado (4 ms).
+2026-12-11T21:25:41.782Z [INICIO ] [unit | WF-04 | intento 1 | trabajador 0] WF-04 — Resolver empates por orden alfabético español
+2026-12-11T21:25:41.782Z [PASO   ] [unit | WF-04 | intento 1 | trabajador 0] Preparación del caso
+2026-12-11T21:25:41.782Z [OK     ] [unit | WF-04 | intento 1 | trabajador 0] Preparación del caso (2 ms)
+2026-12-11T21:25:41.782Z [PASO   ] [unit | WF-04 | intento 1 | trabajador 0] Ordenar frecuencias independientemente del orden de entrada
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Entrada recibida: "zapato oso ñandú nube avión"
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Resultado esperado: [{"word":"avión","count":1},{"word":"nube","count":1},{"word":"ñandú","count":1},{"word":"oso","count":1},{"word":"zapato","count":1}]
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Resultado obtenido: [{"word":"avión","count":1},{"word":"nube","count":1},{"word":"ñandú","count":1},{"word":"oso","count":1},{"word":"zapato","count":1}]
+2026-12-11T21:25:41.783Z [OK     ] [unit | WF-04 | intento 1 | trabajador 0] Ordenar frecuencias independientemente del orden de entrada (0 ms)
+2026-12-11T21:25:41.783Z [PASO   ] [unit | WF-04 | intento 1 | trabajador 0] Ordenar frecuencias independientemente del orden de entrada
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Entrada recibida: "avión nube ñandú oso zapato"
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Resultado esperado: [{"word":"avión","count":1},{"word":"nube","count":1},{"word":"ñandú","count":1},{"word":"oso","count":1},{"word":"zapato","count":1}]
+2026-12-11T21:25:41.727Z [DATOS  ] [unit | WF-04 | intento 1 | trabajador 0] Resultado obtenido: [{"word":"avión","count":1},{"word":"nube","count":1},{"word":"ñandú","count":1},{"word":"oso","count":1},{"word":"zapato","count":1}]
+2026-12-11T21:25:41.783Z [OK     ] [unit | WF-04 | intento 1 | trabajador 0] Ordenar frecuencias independientemente del orden de entrada (0 ms)
+2026-12-11T21:25:41.783Z [PASO   ] [unit | WF-04 | intento 1 | trabajador 0] Limpieza y adjuntos
+2026-12-11T21:25:41.793Z [OK     ] [unit | WF-04 | intento 1 | trabajador 0] Limpieza y adjuntos (3 ms)
+2026-12-11T21:25:41.793Z [OK     ] [unit | WF-04 | intento 1 | trabajador 0] Aprobado (3 ms).
+2026-12-11T21:25:41.796Z [INICIO ] [unit | WF-05 | intento 1 | trabajador 0] WF-05 — Excluir CR, LF y CRLF del conteo de caracteres
+2026-12-11T21:25:41.797Z [PASO   ] [unit | WF-05 | intento 1 | trabajador 0] Preparación del caso
+2026-12-11T21:25:41.797Z [OK     ] [unit | WF-05 | intento 1 | trabajador 0] Preparación del caso (4 ms)
+2026-12-11T21:25:41.797Z [PASO   ] [unit | WF-05 | intento 1 | trabajador 0] Separar palabras por saltos de línea
+2026-12-11T21:25:41.741Z [DATOS  ] [unit | WF-05 | intento 1 | trabajador 0] Entrada recibida: "uno\rdos\ntres\r\nuno"
+2026-12-11T21:25:41.741Z [DATOS  ] [unit | WF-05 | intento 1 | trabajador 0] Resultado esperado: {"words":4,"characters":13,"frequencies":[{"word":"uno","count":2},{"word":"dos","count":1},{"word":"tres","count":1}]}
+2026-12-11T21:25:41.741Z [DATOS  ] [unit | WF-05 | intento 1 | trabajador 0] Resultado obtenido: {"words":4,"characters":13,"frequencies":[{"word":"uno","count":2},{"word":"dos","count":1},{"word":"tres","count":1}]}
+2026-12-11T21:25:41.797Z [OK     ] [unit | WF-05 | intento 1 | trabajador 0] Separar palabras por saltos de línea (0 ms)
+2026-12-11T21:25:41.797Z [PASO   ] [unit | WF-05 | intento 1 | trabajador 0] Limpieza y adjuntos
+2026-12-11T21:25:41.807Z [OK     ] [unit | WF-05 | intento 1 | trabajador 0] Limpieza y adjuntos (2 ms)
+2026-12-11T21:25:41.807Z [OK     ] [unit | WF-05 | intento 1 | trabajador 0] Aprobado (4 ms).
+2026-12-11T21:25:41.810Z [INICIO ] [unit | WF-06 | intento 1 | trabajador 0] WF-06 — Separar palabras por puntuación y símbolos
+2026-12-11T21:25:41.810Z [PASO   ] [unit | WF-06 | intento 1 | trabajador 0] Preparación del caso
+2026-12-11T21:25:41.810Z [OK     ] [unit | WF-06 | intento 1 | trabajador 0] Preparación del caso (2 ms)
+2026-12-11T21:25:41.810Z [PASO   ] [unit | WF-06 | intento 1 | trabajador 0] Contar palabras entre signos y símbolos
+2026-12-11T21:25:41.745Z [DATOS  ] [unit | WF-06 | intento 1 | trabajador 0] Entrada recibida: "¡Hola,hola! ¿QA? API/E2E—QA_42."
+2026-12-11T21:25:41.745Z [DATOS  ] [unit | WF-06 | intento 1 | trabajador 0] Resultado esperado: {"words":7,"characters":31,"frequencies":[{"word":"hola","count":2},{"word":"qa","count":2},{"word":"42","count":1},{"word":"api","count":1},{"word":"e2e","count":1}]}
+2026-12-11T21:25:41.745Z [DATOS  ] [unit | WF-06 | intento 1 | trabajador 0] Resultado obtenido: {"words":7,"characters":31,"frequencies":[{"word":"hola","count":2},{"word":"qa","count":2},{"word":"42","count":1},{"word":"api","count":1},{"word":"e2e","count":1}]}
+2026-12-11T21:25:41.811Z [OK     ] [unit | WF-06 | intento 1 | trabajador 0] Contar palabras entre signos y símbolos (0 ms)
+2026-12-11T21:25:41.811Z [PASO   ] [unit | WF-06 | intento 1 | trabajador 0] No producir palabras para símbolos solos
+2026-12-11T21:25:41.745Z [DATOS  ] [unit | WF-06 | intento 1 | trabajador 0] Entrada recibida: "...—😀"
+2026-12-11T21:25:41.745Z [DATOS  ] [unit | WF-06 | intento 1 | trabajador 0] Resultado esperado: 0
+2026-12-11T21:25:41.745Z [DATOS  ] [unit | WF-06 | intento 1 | trabajador 0] Resultado obtenido: 0
+2026-12-11T21:25:41.811Z [OK     ] [unit | WF-06 | intento 1 | trabajador 0] No producir palabras para símbolos solos (1 ms)
+2026-12-11T21:25:41.811Z [PASO   ] [unit | WF-06 | intento 1 | trabajador 0] Limpieza y adjuntos
+2026-12-11T21:25:41.822Z [OK     ] [unit | WF-06 | intento 1 | trabajador 0] Limpieza y adjuntos (2 ms)
+2026-12-11T21:25:41.822Z [OK     ] [unit | WF-06 | intento 1 | trabajador 0] Aprobado (2 ms).
+(node:67526) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-11T21:25:42.037Z [INICIO ] [integration | WF-07 | intento 1 | trabajador 1] WF-07 — Imprimir el histograma del archivo UTF-8
+2026-12-11T21:25:42.043Z [PASO   ] [integration | WF-07 | intento 1 | trabajador 1] Preparación del caso
+2026-12-11T21:25:42.061Z [OK     ] [integration | WF-07 | intento 1 | trabajador 1] Preparación del caso (18 ms)
+2026-12-11T21:25:42.061Z [PASO   ] [integration | WF-07 | intento 1 | trabajador 1] Leer el archivo y comprobar la salida completa
+2026-12-11T21:25:42.062Z [DATOS  ] [integration | WF-07 | intento 1 | trabajador 1] Entrada recibida: {"archivo":"fixtures/text/example.txt","texto":"farmatodo farmatodo farmatodo farmatodo farmatodo cuida cuida tu salud\nfarmatodo cuida toda tu salud"}
+2026-12-11T21:25:42.062Z [DATOS  ] [integration | WF-07 | intento 1 | trabajador 1] Resultado esperado: {"codigoSalida":0,"error":"","errorProceso":null,"salida":"14 words\n99 characters\nfarmatodo: 6\ncuida: 3\nsalud: 2\ntu: 2\ntoda: 1\n"}
+2026-12-11T21:25:42.136Z [DATOS  ] [integration | WF-07 | intento 1 | trabajador 1] Resultado obtenido: {"codigoSalida":0,"salida":"14 words\n99 characters\nfarmatodo: 6\ncuida: 3\nsalud: 2\ntu: 2\ntoda: 1\n","error":"","errorProceso":null}
+2026-12-11T21:25:42.137Z [OK     ] [integration | WF-07 | intento 1 | trabajador 1] Leer el archivo y comprobar la salida completa (76 ms)
+2026-12-11T21:25:42.137Z [PASO   ] [integration | WF-07 | intento 1 | trabajador 1] Limpieza y adjuntos
+2026-12-11T21:25:42.150Z [OK     ] [integration | WF-07 | intento 1 | trabajador 1] Limpieza y adjuntos (4 ms)
+2026-12-11T21:25:42.150Z [OK     ] [integration | WF-07 | intento 1 | trabajador 1] Aprobado (93 ms).
+2026-12-11T21:25:42.154Z [INICIO ] [integration | WF-08 | intento 1 | trabajador 1] WF-08 — Rechazar argumentos incorrectos con instrucciones de uso
+2026-12-11T21:25:42.154Z [PASO   ] [integration | WF-08 | intento 1 | trabajador 1] Preparación del caso
+2026-12-11T21:25:42.160Z [OK     ] [integration | WF-08 | intento 1 | trabajador 1] Preparación del caso (4 ms)
+2026-12-11T21:25:42.160Z [PASO   ] [integration | WF-08 | intento 1 | trabajador 1] Rechazar cantidad de argumentos inválida
+2026-12-11T21:25:42.145Z [DATOS  ] [integration | WF-08 | intento 1 | trabajador 1] Entrada recibida: {"argumentos":[]}
+2026-12-11T21:25:42.145Z [DATOS  ] [integration | WF-08 | intento 1 | trabajador 1] Resultado esperado: {"codigoSalida":1,"salida":"","error":"Uso: word-frequency <archivo UTF-8>\n","errorProceso":null}
+2026-12-11T21:25:42.188Z [DATOS  ] [integration | WF-08 | intento 1 | trabajador 1] Resultado obtenido: {"codigoSalida":1,"salida":"","error":"Uso: word-frequency <archivo UTF-8>\n","errorProceso":null}
+2026-12-11T21:25:42.188Z [OK     ] [integration | WF-08 | intento 1 | trabajador 1] Rechazar cantidad de argumentos inválida (43 ms)
+2026-12-11T21:25:42.188Z [PASO   ] [integration | WF-08 | intento 1 | trabajador 1] Rechazar cantidad de argumentos inválida
+2026-12-11T21:25:42.188Z [DATOS  ] [integration | WF-08 | intento 1 | trabajador 1] Entrada recibida: {"argumentos":["/Users/alixarevalo/BTC_YOUTUBE/farmatodo-entrega/fixtures/text/example.txt","/Users/alixarevalo/BTC_YOUTUBE/farmatodo-entrega/fixtures/text/example.txt"]}
+2026-12-11T21:25:42.188Z [DATOS  ] [integration | WF-08 | intento 1 | trabajador 1] Resultado esperado: {"codigoSalida":1,"salida":"","error":"Uso: word-frequency <archivo UTF-8>\n","errorProceso":null}
+2026-12-11T21:25:42.229Z [DATOS  ] [integration | WF-08 | intento 1 | trabajador 1] Resultado obtenido: {"codigoSalida":1,"salida":"","error":"Uso: word-frequency <archivo UTF-8>\n","errorProceso":null}
+2026-12-11T21:25:42.230Z [OK     ] [integration | WF-08 | intento 1 | trabajador 1] Rechazar cantidad de argumentos inválida (42 ms)
+2026-12-11T21:25:42.230Z [PASO   ] [integration | WF-08 | intento 1 | trabajador 1] Limpieza y adjuntos
+2026-12-11T21:25:42.239Z [OK     ] [integration | WF-08 | intento 1 | trabajador 1] Limpieza y adjuntos (2 ms)
+2026-12-11T21:25:42.239Z [OK     ] [integration | WF-08 | intento 1 | trabajador 1] Aprobado (87 ms).
+2026-12-11T21:25:42.242Z [INICIO ] [integration | WF-09 | intento 1 | trabajador 1] WF-09 — Informar archivo inexistente sin salida parcial
+2026-12-11T21:25:42.242Z [PASO   ] [integration | WF-09 | intento 1 | trabajador 1] Preparación del caso
+2026-12-11T21:25:42.246Z [OK     ] [integration | WF-09 | intento 1 | trabajador 1] Preparación del caso (3 ms)
+2026-12-11T21:25:42.246Z [PASO   ] [integration | WF-09 | intento 1 | trabajador 1] Rechazar archivo ausente y conservar el diagnóstico
+2026-12-11T21:25:42.236Z [DATOS  ] [integration | WF-09 | intento 1 | trabajador 1] Entrada recibida: {"archivo":"fixtures/text/does-not-exist.txt"}
+2026-12-11T21:25:42.236Z [DATOS  ] [integration | WF-09 | intento 1 | trabajador 1] Resultado esperado: {"codigoSalida":1,"salida":"","errorProceso":null,"error":"Debe contener «No se pudo leer el archivo UTF-8:» y «ENOENT»; no se exige una ruta absoluta fija."}
+2026-12-11T21:25:42.276Z [DATOS  ] [integration | WF-09 | intento 1 | trabajador 1] Resultado obtenido: {"codigoSalida":1,"salida":"","error":"No se pudo leer el archivo UTF-8: ENOENT: no such file or directory, open '/Users/alixarevalo/BTC_YOUTUBE/farmatodo-entrega/fixtures/text/does-not-exist.txt'\n","errorProceso":null}
+2026-12-11T21:25:42.277Z [OK     ] [integration | WF-09 | intento 1 | trabajador 1] Rechazar archivo ausente y conservar el diagnóstico (41 ms)
+2026-12-11T21:25:42.277Z [PASO   ] [integration | WF-09 | intento 1 | trabajador 1] Limpieza y adjuntos
+2026-12-11T21:25:42.285Z [OK     ] [integration | WF-09 | intento 1 | trabajador 1] Limpieza y adjuntos (5 ms)
+2026-12-11T21:25:42.285Z [OK     ] [integration | WF-09 | intento 1 | trabajador 1] Aprobado (46 ms).
+(node:67533) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-11T21:25:42.508Z [INICIO ] [chromium | WC-01 | intento 1 | trabajador 2] Mostrar estadísticas vacías cuando no hay texto
+2026-12-11T21:25:42.516Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:25:42.516Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:25:42.994Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:25:43.908Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (914 ms)
+2026-12-11T21:25:43.908Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Antecedentes (1392 ms)
+2026-12-11T21:25:43.908Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Preparación del caso (1393 ms)
+2026-12-11T21:25:43.912Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Cuando analizo el texto ""
+2026-12-11T21:25:43.913Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Entrada del escenario: {"texto":""}
+2026-12-11T21:25:43.946Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Cuando analizo el texto "" (34 ms)
+2026-12-11T21:25:43.947Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Entonces se muestran 0 palabras y 0 caracteres
+2026-12-11T21:25:43.947Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:25:43.947Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Entrada recibida: {"texto":""}
+2026-12-11T21:25:43.947Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"0","caracteres":"0"}
+2026-12-11T21:25:45.834Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"0","caracteres":"0"}
+2026-12-11T21:25:45.834Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1887 ms)
+2026-12-11T21:25:45.835Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Entonces se muestran 0 palabras y 0 caracteres (1887 ms)
+2026-12-11T21:25:45.835Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Y no se muestran palabras en la densidad
+2026-12-11T21:25:45.835Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Comprobar densidad vacía
+2026-12-11T21:25:45.835Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Entrada recibida: {"texto":""}
+2026-12-11T21:25:45.835Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Resultado esperado: []
+2026-12-11T21:25:45.851Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Resultado obtenido: []
+2026-12-11T21:25:45.851Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Comprobar densidad vacía (16 ms)
+2026-12-11T21:25:45.851Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Y no se muestran palabras en la densidad (16 ms)
+2026-12-11T21:25:45.851Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:25:45.909Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Limpieza y adjuntos (47 ms)
+2026-12-11T21:25:45.909Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Aprobado (3124 ms).
+2026-12-11T21:25:45.915Z [INICIO ] [chromium | WC-02 | intento 1 | trabajador 2] Ordenar las tres palabras más frecuentes por repeticiones
+2026-12-11T21:25:45.915Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:25:45.915Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:25:45.937Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:25:46.956Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (1023 ms)
+2026-12-11T21:25:46.956Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Antecedentes (1058 ms)
+2026-12-11T21:25:46.956Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Preparación del caso (1058 ms)
+2026-12-11T21:25:46.957Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Cuando analizo el texto "apple apple apple apple banana banana banana cherry cherry"
+2026-12-11T21:25:46.957Z [DATOS  ] [chromium | WC-02 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"apple apple apple apple banana banana banana cherry cherry"}
+2026-12-11T21:25:46.969Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Cuando analizo el texto "apple apple apple apple banana banana banana cherry cherry" (12 ms)
+2026-12-11T21:25:46.969Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Entonces se muestran 9 palabras y 58 caracteres
+2026-12-11T21:25:46.969Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:25:46.969Z [DATOS  ] [chromium | WC-02 | intento 1 | trabajador 2] Entrada recibida: {"texto":"apple apple apple apple banana banana banana cherry cherry"}
+2026-12-11T21:25:46.969Z [DATOS  ] [chromium | WC-02 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"9","caracteres":"58"}
+2026-12-11T21:25:48.336Z [DATOS  ] [chromium | WC-02 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"9","caracteres":"58"}
+2026-12-11T21:25:48.336Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1367 ms)
+2026-12-11T21:25:48.337Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Entonces se muestran 9 palabras y 58 caracteres (1367 ms)
+2026-12-11T21:25:48.337Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:25:48.337Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:25:48.337Z [DATOS  ] [chromium | WC-02 | intento 1 | trabajador 2] Entrada recibida: {"texto":"apple apple apple apple banana banana banana cherry cherry"}
+2026-12-11T21:25:48.337Z [DATOS  ] [chromium | WC-02 | intento 1 | trabajador 2] Resultado esperado: [{"word":"apple","occurrences":4},{"word":"banana","occurrences":3},{"word":"cherry","occurrences":2}]
+2026-12-11T21:25:48.406Z [DATOS  ] [chromium | WC-02 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"apple","occurrences":4},{"word":"banana","occurrences":3},{"word":"cherry","occurrences":2}]
+2026-12-11T21:25:48.406Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (69 ms)
+2026-12-11T21:25:48.406Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (69 ms)
+2026-12-11T21:25:48.406Z [PASO   ] [chromium | WC-02 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:25:48.490Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Limpieza y adjuntos (72 ms)
+2026-12-11T21:25:48.491Z [OK     ] [chromium | WC-02 | intento 1 | trabajador 2] Aprobado (2574 ms).
+2026-12-11T21:25:48.495Z [INICIO ] [chromium | WC-03 | intento 1 | trabajador 2] Agrupar mayúsculas y minúsculas sin contar puntuación como palabras
+2026-12-11T21:25:48.496Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:25:48.496Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:25:48.512Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:25:49.326Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (814 ms)
+2026-12-11T21:25:49.327Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Antecedentes (848 ms)
+2026-12-11T21:25:49.327Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Preparación del caso (849 ms)
+2026-12-11T21:25:49.328Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Cuando analizo el texto "Apple, apple! APPLE? banana banana cherry."
+2026-12-11T21:25:49.328Z [DATOS  ] [chromium | WC-03 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"Apple, apple! APPLE? banana banana cherry."}
+2026-12-11T21:25:49.345Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Cuando analizo el texto "Apple, apple! APPLE? banana banana cherry." (16 ms)
+2026-12-11T21:25:49.345Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Entonces se muestran 6 palabras y 42 caracteres
+2026-12-11T21:25:49.345Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:25:49.345Z [DATOS  ] [chromium | WC-03 | intento 1 | trabajador 2] Entrada recibida: {"texto":"Apple, apple! APPLE? banana banana cherry."}
+2026-12-11T21:25:49.345Z [DATOS  ] [chromium | WC-03 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"6","caracteres":"42"}
+2026-12-11T21:25:51.216Z [DATOS  ] [chromium | WC-03 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"6","caracteres":"42"}
+2026-12-11T21:25:51.216Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1870 ms)
+2026-12-11T21:25:51.216Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Entonces se muestran 6 palabras y 42 caracteres (1871 ms)
+2026-12-11T21:25:51.216Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:25:51.216Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:25:51.216Z [DATOS  ] [chromium | WC-03 | intento 1 | trabajador 2] Entrada recibida: {"texto":"Apple, apple! APPLE? banana banana cherry."}
+2026-12-11T21:25:51.216Z [DATOS  ] [chromium | WC-03 | intento 1 | trabajador 2] Resultado esperado: [{"word":"apple","occurrences":3},{"word":"banana","occurrences":2},{"word":"cherry","occurrences":1}]
+2026-12-11T21:25:51.277Z [DATOS  ] [chromium | WC-03 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"apple","occurrences":3},{"word":"banana","occurrences":2},{"word":"cherry","occurrences":1}]
+2026-12-11T21:25:51.277Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (61 ms)
+2026-12-11T21:25:51.277Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (61 ms)
+2026-12-11T21:25:51.277Z [PASO   ] [chromium | WC-03 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:25:51.338Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Limpieza y adjuntos (52 ms)
+2026-12-11T21:25:51.338Z [OK     ] [chromium | WC-03 | intento 1 | trabajador 2] Aprobado (2845 ms).
+2026-12-11T21:25:51.342Z [INICIO ] [chromium | WC-04 | intento 1 | trabajador 2] Separar palabras por saltos de línea sin sumarlos como caracteres
+2026-12-11T21:25:51.342Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:25:51.342Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:25:51.362Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:25:52.127Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (765 ms)
+2026-12-11T21:25:52.128Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Antecedentes (797 ms)
+2026-12-11T21:25:52.128Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Preparación del caso (798 ms)
+2026-12-11T21:25:52.128Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Cuando analizo el siguiente texto:
+2026-12-11T21:25:52.128Z [DATOS  ] [chromium | WC-04 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"apple apple apple\nbanana banana\ncherry"}
+2026-12-11T21:25:52.140Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Cuando analizo el siguiente texto: (12 ms)
+2026-12-11T21:25:52.140Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Entonces se muestran 6 palabras y 36 caracteres
+2026-12-11T21:25:52.140Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:25:52.140Z [DATOS  ] [chromium | WC-04 | intento 1 | trabajador 2] Entrada recibida: {"texto":"apple apple apple\nbanana banana\ncherry"}
+2026-12-11T21:25:52.140Z [DATOS  ] [chromium | WC-04 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"6","caracteres":"36"}
+2026-12-11T21:25:54.516Z [DATOS  ] [chromium | WC-04 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"6","caracteres":"36"}
+2026-12-11T21:25:54.516Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Comprobar palabras y caracteres (2376 ms)
+2026-12-11T21:25:54.517Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Entonces se muestran 6 palabras y 36 caracteres (2376 ms)
+2026-12-11T21:25:54.517Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:25:54.517Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:25:54.517Z [DATOS  ] [chromium | WC-04 | intento 1 | trabajador 2] Entrada recibida: {"texto":"apple apple apple\nbanana banana\ncherry"}
+2026-12-11T21:25:54.517Z [DATOS  ] [chromium | WC-04 | intento 1 | trabajador 2] Resultado esperado: [{"word":"apple","occurrences":3},{"word":"banana","occurrences":2},{"word":"cherry","occurrences":1}]
+2026-12-11T21:25:54.576Z [DATOS  ] [chromium | WC-04 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"apple","occurrences":3},{"word":"banana","occurrences":2},{"word":"cherry","occurrences":1}]
+2026-12-11T21:25:54.576Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (59 ms)
+2026-12-11T21:25:54.576Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (59 ms)
+2026-12-11T21:25:54.576Z [PASO   ] [chromium | WC-04 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:25:54.640Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Limpieza y adjuntos (53 ms)
+2026-12-11T21:25:54.640Z [OK     ] [chromium | WC-04 | intento 1 | trabajador 2] Aprobado (3293 ms).
+2026-12-11T21:25:54.644Z [INICIO ] [chromium | WC-05 | intento 1 | trabajador 2] Mostrar una sola entrada de densidad para una palabra única
+2026-12-11T21:25:54.644Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:25:54.644Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:25:54.664Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:25:55.728Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (1064 ms)
+2026-12-11T21:25:55.728Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Antecedentes (1098 ms)
+2026-12-11T21:25:55.729Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Preparación del caso (1098 ms)
+2026-12-11T21:25:55.729Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Cuando analizo el texto "farmatodo"
+2026-12-11T21:25:55.729Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"farmatodo"}
+2026-12-11T21:25:55.778Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Cuando analizo el texto "farmatodo" (49 ms)
+2026-12-11T21:25:55.779Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Entonces se muestra 1 palabra y 9 caracteres
+2026-12-11T21:25:55.779Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:25:55.779Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Entrada recibida: {"texto":"farmatodo"}
+2026-12-11T21:25:55.779Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"1","caracteres":"9"}
+2026-12-11T21:25:57.657Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"1","caracteres":"9"}
+2026-12-11T21:25:57.657Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1878 ms)
+2026-12-11T21:25:57.657Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Entonces se muestra 1 palabra y 9 caracteres (1878 ms)
+2026-12-11T21:25:57.657Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:25:57.657Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:25:57.657Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Entrada recibida: {"texto":"farmatodo"}
+2026-12-11T21:25:57.657Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Resultado esperado: [{"word":"farmatodo","occurrences":1}]
+2026-12-11T21:25:57.693Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"farmatodo","occurrences":1}]
+2026-12-11T21:25:57.694Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (36 ms)
+2026-12-11T21:25:57.694Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (37 ms)
+2026-12-11T21:25:57.694Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:25:57.756Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Limpieza y adjuntos (53 ms)
+2026-12-11T21:25:57.757Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Aprobado (3111 ms).
+2026-12-11T21:25:57.760Z [INICIO ] [chromium | WC-06 | intento 1 | trabajador 2] Sustituir las estadísticas anteriores al reemplazar el texto
+2026-12-11T21:25:57.760Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:25:57.761Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:25:57.780Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:25:58.589Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (809 ms)
+2026-12-11T21:25:58.589Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Antecedentes (841 ms)
+2026-12-11T21:25:58.589Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Preparación del caso (841 ms)
+2026-12-11T21:25:58.590Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Dado que el texto actual es "apple apple banana"
+2026-12-11T21:25:58.590Z [DATOS  ] [chromium | WC-06 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"apple apple banana"}
+2026-12-11T21:25:58.604Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Dado que el texto actual es "apple apple banana" (13 ms)
+2026-12-11T21:25:58.604Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Cuando reemplazo el contenido por "cherry"
+2026-12-11T21:25:58.604Z [DATOS  ] [chromium | WC-06 | intento 1 | trabajador 2] Entrada del escenario: {"operacion":"Reemplazar","anterior":{"texto":"apple apple banana"},"texto":"cherry"}
+2026-12-11T21:25:58.631Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Cuando reemplazo el contenido por "cherry" (27 ms)
+2026-12-11T21:25:58.631Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Entonces se muestra 1 palabra y 6 caracteres
+2026-12-11T21:25:58.631Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:25:58.631Z [DATOS  ] [chromium | WC-06 | intento 1 | trabajador 2] Entrada recibida: {"operacion":"Reemplazar","anterior":{"texto":"apple apple banana"},"texto":"cherry"}
+2026-12-11T21:25:58.631Z [DATOS  ] [chromium | WC-06 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"1","caracteres":"6"}
+2026-12-11T21:26:00.000Z [DATOS  ] [chromium | WC-06 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"1","caracteres":"6"}
+2026-12-11T21:26:00.000Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1369 ms)
+2026-12-11T21:26:00.001Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Entonces se muestra 1 palabra y 6 caracteres (1369 ms)
+2026-12-11T21:26:00.001Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:26:00.001Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:26:00.001Z [DATOS  ] [chromium | WC-06 | intento 1 | trabajador 2] Entrada recibida: {"operacion":"Reemplazar","anterior":{"texto":"apple apple banana"},"texto":"cherry"}
+2026-12-11T21:26:00.001Z [DATOS  ] [chromium | WC-06 | intento 1 | trabajador 2] Resultado esperado: [{"word":"cherry","occurrences":1}]
+2026-12-11T21:26:00.036Z [DATOS  ] [chromium | WC-06 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"cherry","occurrences":1}]
+2026-12-11T21:26:00.036Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (36 ms)
+2026-12-11T21:26:00.037Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (35 ms)
+2026-12-11T21:26:00.037Z [PASO   ] [chromium | WC-06 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:26:00.090Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Limpieza y adjuntos (46 ms)
+2026-12-11T21:26:00.090Z [OK     ] [chromium | WC-06 | intento 1 | trabajador 2] Aprobado (2329 ms).
+2026-12-11T21:26:00.093Z [INICIO ] [chromium | WC-07 | intento 1 | trabajador 2] Limpiar las estadísticas al borrar el texto
+2026-12-11T21:26:00.093Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:26:00.093Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:26:00.115Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:26:00.857Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (742 ms)
+2026-12-11T21:26:00.857Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Antecedentes (775 ms)
+2026-12-11T21:26:00.857Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Preparación del caso (775 ms)
+2026-12-11T21:26:00.858Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Dado que el texto actual es "apple apple banana"
+2026-12-11T21:26:00.858Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"apple apple banana"}
+2026-12-11T21:26:00.874Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Dado que el texto actual es "apple apple banana" (16 ms)
+2026-12-11T21:26:00.875Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Cuando borro todo el contenido
+2026-12-11T21:26:00.875Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Entrada del escenario: {"operacion":"Borrar","anterior":{"texto":"apple apple banana"},"texto":""}
+2026-12-11T21:26:00.898Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Cuando borro todo el contenido (23 ms)
+2026-12-11T21:26:00.898Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Entonces se muestran 0 palabras y 0 caracteres
+2026-12-11T21:26:00.898Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:00.899Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Entrada recibida: {"operacion":"Borrar","anterior":{"texto":"apple apple banana"},"texto":""}
+2026-12-11T21:26:00.899Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"0","caracteres":"0"}
+2026-12-11T21:26:02.242Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"0","caracteres":"0"}
+2026-12-11T21:26:02.242Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1343 ms)
+2026-12-11T21:26:02.242Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Entonces se muestran 0 palabras y 0 caracteres (1344 ms)
+2026-12-11T21:26:02.242Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Y no se muestran palabras en la densidad
+2026-12-11T21:26:02.242Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Comprobar densidad vacía
+2026-12-11T21:26:02.242Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Entrada recibida: {"operacion":"Borrar","anterior":{"texto":"apple apple banana"},"texto":""}
+2026-12-11T21:26:02.242Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Resultado esperado: []
+2026-12-11T21:26:02.256Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Resultado obtenido: []
+2026-12-11T21:26:02.256Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Comprobar densidad vacía (14 ms)
+2026-12-11T21:26:02.256Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Y no se muestran palabras en la densidad (14 ms)
+2026-12-11T21:26:02.256Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:26:02.306Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Limpieza y adjuntos (42 ms)
+2026-12-11T21:26:02.306Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Aprobado (2210 ms).
+2026-12-11T21:26:02.310Z [INICIO ] [chromium | WC-08 | intento 1 | trabajador 2] Ignorar espacios múltiples al contar palabras
+2026-12-11T21:26:02.312Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:26:02.312Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:26:02.330Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:26:03.125Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (795 ms)
+2026-12-11T21:26:03.125Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Antecedentes (827 ms)
+2026-12-11T21:26:03.126Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Preparación del caso (828 ms)
+2026-12-11T21:26:03.127Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Cuando analizo el texto "apple  apple   banana"
+2026-12-11T21:26:03.127Z [DATOS  ] [chromium | WC-08 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"apple  apple   banana"}
+2026-12-11T21:26:03.157Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Cuando analizo el texto "apple  apple   banana" (30 ms)
+2026-12-11T21:26:03.158Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Entonces se muestran 3 palabras y 21 caracteres
+2026-12-11T21:26:03.158Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:03.158Z [DATOS  ] [chromium | WC-08 | intento 1 | trabajador 2] Entrada recibida: {"texto":"apple  apple   banana"}
+2026-12-11T21:26:03.158Z [DATOS  ] [chromium | WC-08 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"3","caracteres":"21"}
+2026-12-11T21:26:04.518Z [DATOS  ] [chromium | WC-08 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"3","caracteres":"21"}
+2026-12-11T21:26:04.518Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1361 ms)
+2026-12-11T21:26:04.518Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Entonces se muestran 3 palabras y 21 caracteres (1360 ms)
+2026-12-11T21:26:04.519Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:26:04.519Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:26:04.519Z [DATOS  ] [chromium | WC-08 | intento 1 | trabajador 2] Entrada recibida: {"texto":"apple  apple   banana"}
+2026-12-11T21:26:04.519Z [DATOS  ] [chromium | WC-08 | intento 1 | trabajador 2] Resultado esperado: [{"word":"apple","occurrences":2},{"word":"banana","occurrences":1}]
+2026-12-11T21:26:04.573Z [DATOS  ] [chromium | WC-08 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"apple","occurrences":2},{"word":"banana","occurrences":1}]
+2026-12-11T21:26:04.574Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (55 ms)
+2026-12-11T21:26:04.574Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (55 ms)
+2026-12-11T21:26:04.574Z [PASO   ] [chromium | WC-08 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:26:04.642Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Limpieza y adjuntos (58 ms)
+2026-12-11T21:26:04.642Z [OK     ] [chromium | WC-08 | intento 1 | trabajador 2] Aprobado (2328 ms).
+2026-12-11T21:26:04.647Z [INICIO ] [chromium | WC-09 | intento 1 | trabajador 2] No producir palabras cuando el texto contiene solo espacios
+2026-12-11T21:26:04.648Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:26:04.648Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:26:04.667Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:26:05.474Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (807 ms)
+2026-12-11T21:26:05.475Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Antecedentes (841 ms)
+2026-12-11T21:26:05.475Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Preparación del caso (842 ms)
+2026-12-11T21:26:05.475Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Cuando analizo el texto "   "
+2026-12-11T21:26:05.475Z [DATOS  ] [chromium | WC-09 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"   "}
+2026-12-11T21:26:05.487Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Cuando analizo el texto "   " (11 ms)
+2026-12-11T21:26:05.487Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Entonces se muestran 0 palabras y 3 caracteres
+2026-12-11T21:26:05.487Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:05.487Z [DATOS  ] [chromium | WC-09 | intento 1 | trabajador 2] Entrada recibida: {"texto":"   "}
+2026-12-11T21:26:05.487Z [DATOS  ] [chromium | WC-09 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"0","caracteres":"3"}
+2026-12-11T21:26:06.846Z [DATOS  ] [chromium | WC-09 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"0","caracteres":"3"}
+2026-12-11T21:26:06.846Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1359 ms)
+2026-12-11T21:26:06.846Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Entonces se muestran 0 palabras y 3 caracteres (1359 ms)
+2026-12-11T21:26:06.846Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Y no se muestran palabras en la densidad
+2026-12-11T21:26:06.846Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Comprobar densidad vacía
+2026-12-11T21:26:06.846Z [DATOS  ] [chromium | WC-09 | intento 1 | trabajador 2] Entrada recibida: {"texto":"   "}
+2026-12-11T21:26:06.846Z [DATOS  ] [chromium | WC-09 | intento 1 | trabajador 2] Resultado esperado: []
+2026-12-11T21:26:06.858Z [DATOS  ] [chromium | WC-09 | intento 1 | trabajador 2] Resultado obtenido: []
+2026-12-11T21:26:06.858Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Comprobar densidad vacía (12 ms)
+2026-12-11T21:26:06.858Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Y no se muestran palabras en la densidad (12 ms)
+2026-12-11T21:26:06.858Z [PASO   ] [chromium | WC-09 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:26:06.921Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Limpieza y adjuntos (56 ms)
+2026-12-11T21:26:06.921Z [OK     ] [chromium | WC-09 | intento 1 | trabajador 2] Aprobado (2276 ms).
+2026-12-11T21:26:06.925Z [INICIO ] [chromium | WC-10 | intento 1 | trabajador 2] Mantener las tildes en las palabras frecuentes
+2026-12-11T21:26:06.926Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:26:06.926Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:26:06.946Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:26:07.814Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (868 ms)
+2026-12-11T21:26:07.814Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Antecedentes (900 ms)
+2026-12-11T21:26:07.815Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Preparación del caso (901 ms)
+2026-12-11T21:26:07.815Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Cuando analizo el texto "café café café árbol árbol limón"
+2026-12-11T21:26:07.815Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"café café café árbol árbol limón"}
+2026-12-11T21:26:07.833Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Cuando analizo el texto "café café café árbol árbol limón" (18 ms)
+2026-12-11T21:26:07.833Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Entonces se muestran 6 palabras y 32 caracteres
+2026-12-11T21:26:07.833Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:07.833Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Entrada recibida: {"texto":"café café café árbol árbol limón"}
+2026-12-11T21:26:07.833Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"6","caracteres":"32"}
+2026-12-11T21:26:09.713Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"6","caracteres":"32"}
+2026-12-11T21:26:09.713Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1880 ms)
+2026-12-11T21:26:09.713Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Entonces se muestran 6 palabras y 32 caracteres (1880 ms)
+2026-12-11T21:26:09.714Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:26:09.714Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:26:09.714Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Entrada recibida: {"texto":"café café café árbol árbol limón"}
+2026-12-11T21:26:09.714Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Resultado esperado: [{"word":"café","occurrences":3},{"word":"árbol","occurrences":2},{"word":"limón","occurrences":1}]
+2026-12-11T21:26:09.774Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"café","occurrences":3},{"word":"árbol","occurrences":2},{"word":"limón","occurrences":1}]
+2026-12-11T21:26:09.774Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (61 ms)
+2026-12-11T21:26:09.774Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (61 ms)
+2026-12-11T21:26:09.775Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:26:09.840Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Limpieza y adjuntos (57 ms)
+2026-12-11T21:26:09.841Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Aprobado (2911 ms).
+2026-12-11T21:26:09.845Z [INICIO ] [chromium | WC-11 | intento 1 | trabajador 2] Excluir palabras comunes de la densidad sin excluirlas del total
+2026-12-11T21:26:09.846Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:26:09.846Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:26:09.864Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:26:10.609Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (745 ms)
+2026-12-11T21:26:10.609Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Antecedentes (778 ms)
+2026-12-11T21:26:10.609Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Preparación del caso (778 ms)
+2026-12-11T21:26:10.610Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Cuando analizo el texto "the the the the apple apple apple banana banana cherry"
+2026-12-11T21:26:10.610Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"the the the the apple apple apple banana banana cherry"}
+2026-12-11T21:26:10.639Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Cuando analizo el texto "the the the the apple apple apple banana banana cherry" (29 ms)
+2026-12-11T21:26:10.639Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Entonces se muestran 10 palabras y 54 caracteres
+2026-12-11T21:26:10.639Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:10.639Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Entrada recibida: {"texto":"the the the the apple apple apple banana banana cherry"}
+2026-12-11T21:26:10.639Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"10","caracteres":"54"}
+2026-12-11T21:26:12.496Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"10","caracteres":"54"}
+2026-12-11T21:26:12.496Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1857 ms)
+2026-12-11T21:26:12.496Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Entonces se muestran 10 palabras y 54 caracteres (1857 ms)
+2026-12-11T21:26:12.497Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:26:12.497Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:26:12.497Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Entrada recibida: {"texto":"the the the the apple apple apple banana banana cherry"}
+2026-12-11T21:26:12.497Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Resultado esperado: [{"word":"apple","occurrences":3},{"word":"banana","occurrences":2},{"word":"cherry","occurrences":1}]
+2026-12-11T21:26:12.564Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"apple","occurrences":3},{"word":"banana","occurrences":2},{"word":"cherry","occurrences":1}]
+2026-12-11T21:26:12.564Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (67 ms)
+2026-12-11T21:26:12.564Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (67 ms)
+2026-12-11T21:26:12.564Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:26:12.625Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Limpieza y adjuntos (50 ms)
+2026-12-11T21:26:12.625Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Aprobado (2777 ms).
+2026-12-11T21:26:12.630Z [INICIO ] [chromium | WC-12 | intento 1 | trabajador 2] Seleccionar las tres palabras principales entre cinco palabras distintas
+2026-12-11T21:26:12.630Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Preparación del caso
+2026-12-11T21:26:12.630Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Antecedentes
+2026-12-11T21:26:12.646Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada
+2026-12-11T21:26:13.458Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Dado que el editor está disponible con la configuración predeterminada (812 ms)
+2026-12-11T21:26:13.459Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Antecedentes (844 ms)
+2026-12-11T21:26:13.459Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Preparación del caso (845 ms)
+2026-12-11T21:26:13.459Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Cuando analizo el texto "apple apple apple apple apple banana banana banana banana cherry cherry cherry mango mango kiwi"
+2026-12-11T21:26:13.460Z [DATOS  ] [chromium | WC-12 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"apple apple apple apple apple banana banana banana banana cherry cherry cherry mango mango kiwi"}
+2026-12-11T21:26:13.475Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Cuando analizo el texto "apple apple apple apple apple banana banana banana banana cherry cherry cherry mango mango kiwi" (16 ms)
+2026-12-11T21:26:13.476Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Entonces se muestran 15 palabras y 95 caracteres
+2026-12-11T21:26:13.476Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:13.476Z [DATOS  ] [chromium | WC-12 | intento 1 | trabajador 2] Entrada recibida: {"texto":"apple apple apple apple apple banana banana banana banana cherry cherry cherry mango mango kiwi"}
+2026-12-11T21:26:13.476Z [DATOS  ] [chromium | WC-12 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"15","caracteres":"95"}
+2026-12-11T21:26:15.356Z [DATOS  ] [chromium | WC-12 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"15","caracteres":"95"}
+2026-12-11T21:26:15.356Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1880 ms)
+2026-12-11T21:26:15.356Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Entonces se muestran 15 palabras y 95 caracteres (1880 ms)
+2026-12-11T21:26:15.356Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden:
+2026-12-11T21:26:15.356Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:26:15.356Z [DATOS  ] [chromium | WC-12 | intento 1 | trabajador 2] Entrada recibida: {"texto":"apple apple apple apple apple banana banana banana banana cherry cherry cherry mango mango kiwi"}
+2026-12-11T21:26:15.356Z [DATOS  ] [chromium | WC-12 | intento 1 | trabajador 2] Resultado esperado: [{"word":"apple","occurrences":5},{"word":"banana","occurrences":4},{"word":"cherry","occurrences":3}]
+2026-12-11T21:26:15.422Z [DATOS  ] [chromium | WC-12 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"apple","occurrences":5},{"word":"banana","occurrences":4},{"word":"cherry","occurrences":3}]
+2026-12-11T21:26:15.422Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (66 ms)
+2026-12-11T21:26:15.423Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Y las palabras más frecuentes aparecen en este orden: (66 ms)
+2026-12-11T21:26:15.423Z [PASO   ] [chromium | WC-12 | intento 1 | trabajador 2] Limpieza y adjuntos
+2026-12-11T21:26:15.489Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Limpieza y adjuntos (58 ms)
+2026-12-11T21:26:15.489Z [OK     ] [chromium | WC-12 | intento 1 | trabajador 2] Aprobado (2860 ms).
+2026-12-11T21:26:15.540Z [RESUMEN] [suite] Aprobado. Intentos: Aprobado=21. Duración: 34111 ms.

@@ -1,0 +1,61 @@
+{
+  "title": "WC-08 — Ignorar espacios múltiples al contar palabras",
+  "area": "WordCounter — Web",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:26:02.302Z",
+    "Inicio Colombia": "11/12/2026, 4:26:02 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "chromium",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "https://wordcounter.net/",
+    "Navegador": "Chromium 151.0.7922.34",
+    "Viewport": "1440 × 900",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Comprobar palabras y caracteres",
+      "input": {
+        "texto": "apple  apple   banana"
+      },
+      "expected": {
+        "palabras": "3",
+        "caracteres": "21"
+      },
+      "actual": {
+        "palabras": "3",
+        "caracteres": "21"
+      },
+      "status": "aprobado"
+    },
+    {
+      "label": "Comparar el ranking de palabras y repeticiones",
+      "input": {
+        "texto": "apple  apple   banana"
+      },
+      "expected": [
+        {
+          "word": "apple",
+          "occurrences": 2
+        },
+        {
+          "word": "banana",
+          "occurrences": 1
+        }
+      ],
+      "actual": [
+        {
+          "word": "apple",
+          "occurrences": 2
+        },
+        {
+          "word": "banana",
+          "occurrences": 1
+        }
+      ],
+      "status": "aprobado"
+    }
+  ]
+}

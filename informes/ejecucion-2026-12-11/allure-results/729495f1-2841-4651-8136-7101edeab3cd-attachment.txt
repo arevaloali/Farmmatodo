@@ -1,0 +1,12 @@
+2026-12-11T21:26:00.858Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"apple apple banana"}
+2026-12-11T21:26:00.875Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Entrada del escenario: {"operacion":"Borrar","anterior":{"texto":"apple apple banana"},"texto":""}
+2026-12-11T21:26:00.898Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:00.899Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Entrada recibida: {"operacion":"Borrar","anterior":{"texto":"apple apple banana"},"texto":""}
+2026-12-11T21:26:00.899Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"0","caracteres":"0"}
+2026-12-11T21:26:02.242Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"0","caracteres":"0"}
+2026-12-11T21:26:02.242Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1343 ms)
+2026-12-11T21:26:02.242Z [PASO   ] [chromium | WC-07 | intento 1 | trabajador 2] Comprobar densidad vacía
+2026-12-11T21:26:02.242Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Entrada recibida: {"operacion":"Borrar","anterior":{"texto":"apple apple banana"},"texto":""}
+2026-12-11T21:26:02.242Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Resultado esperado: []
+2026-12-11T21:26:02.256Z [DATOS  ] [chromium | WC-07 | intento 1 | trabajador 2] Resultado obtenido: []
+2026-12-11T21:26:02.256Z [OK     ] [chromium | WC-07 | intento 1 | trabajador 2] Comprobar densidad vacía (14 ms)

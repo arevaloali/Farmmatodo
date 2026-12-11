@@ -1,0 +1,60 @@
+{
+  "title": "WF-05 — Excluir CR, LF y CRLF del conteo de caracteres",
+  "area": "Contador — Dominio",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:41.740Z",
+    "Inicio Colombia": "11/12/2026, 4:25:41 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "unit",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "No aplica: prueba local",
+    "Navegador": "No aplica: prueba local",
+    "Viewport": "No aplica: prueba local",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Separar palabras por saltos de línea",
+      "input": "uno\rdos\ntres\r\nuno",
+      "expected": {
+        "words": 4,
+        "characters": 13,
+        "frequencies": [
+          {
+            "word": "uno",
+            "count": 2
+          },
+          {
+            "word": "dos",
+            "count": 1
+          },
+          {
+            "word": "tres",
+            "count": 1
+          }
+        ]
+      },
+      "actual": {
+        "words": 4,
+        "characters": 13,
+        "frequencies": [
+          {
+            "word": "uno",
+            "count": 2
+          },
+          {
+            "word": "dos",
+            "count": 1
+          },
+          {
+            "word": "tres",
+            "count": 1
+          }
+        ]
+      },
+      "status": "aprobado"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+2026-12-11T21:25:44.222Z [DATOS  ] [control | CONTROL-01 | intento 1 | trabajador 0] Entrada del escenario: {"tipo":"Control offline deliberado","texto":"57"}
+2026-12-11T21:25:44.223Z [PASO   ] [control | CONTROL-01 | intento 1 | trabajador 0] Comprobar caracteres
+2026-12-11T21:25:44.223Z [DATOS  ] [control | CONTROL-01 | intento 1 | trabajador 0] Entrada recibida: {"tipo":"Control offline deliberado","texto":"57"}
+2026-12-11T21:25:44.223Z [DATOS  ] [control | CONTROL-01 | intento 1 | trabajador 0] Resultado esperado: {"caracteres":"58"}
+2026-12-11T21:25:44.533Z [DATOS  ] [control | CONTROL-01 | intento 1 | trabajador 0] Resultado obtenido: {"caracteres":"57"}
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] Comprobar caracteres (310 ms): expect(locator).toHaveText(expected) failed
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] 
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] Locator:  getByRole('heading')
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] Expected: "58"
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] Received: "57"
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] Timeout:  300ms
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] 
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] Call log:
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0]   - Expect "toHaveText" with timeout 300ms
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0]   - waiting for getByRole('heading')
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0]     7 × locator resolved to <h1>57</h1>
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0]       - unexpected value "57"
+2026-12-11T21:25:44.533Z [ERROR  ] [control | CONTROL-01 | intento 1 | trabajador 0] 

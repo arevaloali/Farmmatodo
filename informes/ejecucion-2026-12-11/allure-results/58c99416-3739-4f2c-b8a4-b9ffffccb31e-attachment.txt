@@ -1,0 +1,6 @@
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Entrada recibida: ""
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Resultado esperado: {"words":0,"characters":0,"frequencies":[]}
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Resultado obtenido: {"words":0,"characters":0,"frequencies":[]}
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Entrada recibida: "  \t\r\n"
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Resultado esperado: {"words":0,"characters":3,"frequencies":[]}
+2026-12-11T21:25:41.712Z [DATOS  ] [unit | WF-02 | intento 1 | trabajador 0] Resultado obtenido: {"words":0,"characters":3,"frequencies":[]}

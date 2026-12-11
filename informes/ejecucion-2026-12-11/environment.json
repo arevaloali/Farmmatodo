@@ -1,0 +1,13 @@
+{
+  "started": "2026-12-11T21:25:39.982Z",
+  "command": [
+    "npx",
+    "--no-install",
+    "playwright",
+    "test"
+  ],
+  "node": "v24.24.0",
+  "platform": "darwin",
+  "revision": null,
+  "scope": "all"
+}

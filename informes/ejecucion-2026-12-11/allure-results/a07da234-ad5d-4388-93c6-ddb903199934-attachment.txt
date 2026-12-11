@@ -1,0 +1,11 @@
+2026-12-11T21:26:10.610Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"the the the the apple apple apple banana banana cherry"}
+2026-12-11T21:26:10.639Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:10.639Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Entrada recibida: {"texto":"the the the the apple apple apple banana banana cherry"}
+2026-12-11T21:26:10.639Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"10","caracteres":"54"}
+2026-12-11T21:26:12.496Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"10","caracteres":"54"}
+2026-12-11T21:26:12.496Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1857 ms)
+2026-12-11T21:26:12.497Z [PASO   ] [chromium | WC-11 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:26:12.497Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Entrada recibida: {"texto":"the the the the apple apple apple banana banana cherry"}
+2026-12-11T21:26:12.497Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Resultado esperado: [{"word":"apple","occurrences":3},{"word":"banana","occurrences":2},{"word":"cherry","occurrences":1}]
+2026-12-11T21:26:12.564Z [DATOS  ] [chromium | WC-11 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"apple","occurrences":3},{"word":"banana","occurrences":2},{"word":"cherry","occurrences":1}]
+2026-12-11T21:26:12.564Z [OK     ] [chromium | WC-11 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (67 ms)

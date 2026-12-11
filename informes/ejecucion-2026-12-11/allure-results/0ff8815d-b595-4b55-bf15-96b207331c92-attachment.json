@@ -1,0 +1,83 @@
+{
+  "title": "WF-06 — Separar palabras por puntuación y símbolos",
+  "area": "Contador — Dominio",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:41.745Z",
+    "Inicio Colombia": "11/12/2026, 4:25:41 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "unit",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "No aplica: prueba local",
+    "Navegador": "No aplica: prueba local",
+    "Viewport": "No aplica: prueba local",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Contar palabras entre signos y símbolos",
+      "input": "¡Hola,hola! ¿QA? API/E2E—QA_42.",
+      "expected": {
+        "words": 7,
+        "characters": 31,
+        "frequencies": [
+          {
+            "word": "hola",
+            "count": 2
+          },
+          {
+            "word": "qa",
+            "count": 2
+          },
+          {
+            "word": "42",
+            "count": 1
+          },
+          {
+            "word": "api",
+            "count": 1
+          },
+          {
+            "word": "e2e",
+            "count": 1
+          }
+        ]
+      },
+      "actual": {
+        "words": 7,
+        "characters": 31,
+        "frequencies": [
+          {
+            "word": "hola",
+            "count": 2
+          },
+          {
+            "word": "qa",
+            "count": 2
+          },
+          {
+            "word": "42",
+            "count": 1
+          },
+          {
+            "word": "api",
+            "count": 1
+          },
+          {
+            "word": "e2e",
+            "count": 1
+          }
+        ]
+      },
+      "status": "aprobado"
+    },
+    {
+      "label": "No producir palabras para símbolos solos",
+      "input": "...—😀",
+      "expected": 0,
+      "actual": 0,
+      "status": "aprobado"
+    }
+  ]
+}

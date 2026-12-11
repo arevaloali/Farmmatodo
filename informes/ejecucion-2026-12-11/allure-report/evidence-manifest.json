@@ -1,0 +1,56 @@
+[
+  {
+    "source": "docs/evidence/cart-dom.json",
+    "path": "evidence/cart-dom.json",
+    "bytes": 1420,
+    "sha256": "52b11e820563c5c568661b8e12b464df9874cf8b95e3f521cace8080f4c01011"
+  },
+  {
+    "source": "docs/evidence/controls-dom.json",
+    "path": "evidence/controls-dom.json",
+    "bytes": 2057,
+    "sha256": "571217fb5cd3b334976ab89660b4bac2d6a1ccccf599721532c61682a33fe1fb"
+  },
+  {
+    "source": "docs/evidence/explorations/2026-12-11T05-31-12-069Z/cart-keyboard.png",
+    "path": "evidence/explorations/2026-12-11T05-31-12-069Z/cart-keyboard.png",
+    "bytes": 654015,
+    "sha256": "746d8e905c8b2a1a8aa64a4a6457f0d189aee9fcf5e90b86dae2ee2df2023111"
+  },
+  {
+    "source": "docs/evidence/explorations/2026-12-11T05-31-12-069Z/empty-search.png",
+    "path": "evidence/explorations/2026-12-11T05-31-12-069Z/empty-search.png",
+    "bytes": 79079,
+    "sha256": "c730bdd2542946b77db81bb6f0b7b1b69c36f92ab2dab531327926ad915689ef"
+  },
+  {
+    "source": "docs/evidence/explorations/2026-12-11T05-31-12-069Z/observations.json",
+    "path": "evidence/explorations/2026-12-11T05-31-12-069Z/observations.json",
+    "bytes": 580,
+    "sha256": "fc535c134e0585c9f0880511638152aad7d41bdcf912080fd68dbd29c61c53ec"
+  },
+  {
+    "source": "docs/evidence/explorations/2026-12-11T05-31-12-069Z/product-detail.png",
+    "path": "evidence/explorations/2026-12-11T05-31-12-069Z/product-detail.png",
+    "bytes": 179871,
+    "sha256": "26e6af7c1aeb8706f5f8de34ef71a6fabeb2ecef48493b5b2cdae692faa0cc88"
+  },
+  {
+    "source": "docs/evidence/explorations/2026-12-11T05-31-12-069Z/search-results.png",
+    "path": "evidence/explorations/2026-12-11T05-31-12-069Z/search-results.png",
+    "bytes": 161055,
+    "sha256": "4132a36048f95d4f620e6e02d2b606c05517ae12c516db2eb30c6808c0423c4c"
+  },
+  {
+    "source": "docs/evidence/farmatodo-desktop.png",
+    "path": "evidence/farmatodo-desktop.png",
+    "bytes": 1168991,
+    "sha256": "8cb2e283e555780750c978629e9f3e0ac91f1a7542c6f5cf0b8668ace2c01b1d"
+  },
+  {
+    "source": "docs/evidence/wordcounter-editor.json",
+    "path": "evidence/wordcounter-editor.json",
+    "bytes": 506,
+    "sha256": "7b8381996d4d98cf49f13f768891091b88be3fc6cc63c45cb01baffa42627fed"
+  }
+]

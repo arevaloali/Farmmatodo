@@ -1,0 +1,14 @@
+{
+  "started": "2026-12-11T05:31:12.194Z",
+  "viewport": "1440x900",
+  "reachedCartByTab": true,
+  "cartEnterNavigated": false,
+  "emptySearchEnterNavigated": true,
+  "emptySearch": {
+    "url": "https://www.farmatodo.com.co/buscar?product=zzqa987654sinproducto&departamento=Todos&filtros=",
+    "message": "No se han encontrado más resultados"
+  },
+  "productSearchEnterNavigated": true,
+  "searchResultsUrl": "https://www.farmatodo.com.co/buscar?product=lactovit&departamento=Todos&filtros=",
+  "productUrl": "https://www.farmatodo.com.co/producto/1050639-ducha-lactovit-gel"
+}

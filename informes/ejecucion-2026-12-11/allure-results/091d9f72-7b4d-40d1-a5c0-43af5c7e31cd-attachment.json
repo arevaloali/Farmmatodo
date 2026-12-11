@@ -1,0 +1,117 @@
+{
+  "title": "WF-04 — Resolver empates por orden alfabético español",
+  "area": "Contador — Dominio",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:41.726Z",
+    "Inicio Colombia": "11/12/2026, 4:25:41 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "unit",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "No aplica: prueba local",
+    "Navegador": "No aplica: prueba local",
+    "Viewport": "No aplica: prueba local",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Ordenar frecuencias independientemente del orden de entrada",
+      "input": "zapato oso ñandú nube avión",
+      "expected": [
+        {
+          "word": "avión",
+          "count": 1
+        },
+        {
+          "word": "nube",
+          "count": 1
+        },
+        {
+          "word": "ñandú",
+          "count": 1
+        },
+        {
+          "word": "oso",
+          "count": 1
+        },
+        {
+          "word": "zapato",
+          "count": 1
+        }
+      ],
+      "actual": [
+        {
+          "word": "avión",
+          "count": 1
+        },
+        {
+          "word": "nube",
+          "count": 1
+        },
+        {
+          "word": "ñandú",
+          "count": 1
+        },
+        {
+          "word": "oso",
+          "count": 1
+        },
+        {
+          "word": "zapato",
+          "count": 1
+        }
+      ],
+      "status": "aprobado"
+    },
+    {
+      "label": "Ordenar frecuencias independientemente del orden de entrada",
+      "input": "avión nube ñandú oso zapato",
+      "expected": [
+        {
+          "word": "avión",
+          "count": 1
+        },
+        {
+          "word": "nube",
+          "count": 1
+        },
+        {
+          "word": "ñandú",
+          "count": 1
+        },
+        {
+          "word": "oso",
+          "count": 1
+        },
+        {
+          "word": "zapato",
+          "count": 1
+        }
+      ],
+      "actual": [
+        {
+          "word": "avión",
+          "count": 1
+        },
+        {
+          "word": "nube",
+          "count": 1
+        },
+        {
+          "word": "ñandú",
+          "count": 1
+        },
+        {
+          "word": "oso",
+          "count": 1
+        },
+        {
+          "word": "zapato",
+          "count": 1
+        }
+      ],
+      "status": "aprobado"
+    }
+  ]
+}

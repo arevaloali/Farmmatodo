@@ -1,0 +1,6 @@
+2026-12-11T21:25:41.720Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Entrada recibida: "ÁRBOL árbol 😀 東京"
+2026-12-11T21:25:41.720Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Resultado esperado: {"words":3,"characters":17,"frequencies":[{"word":"árbol","count":2},{"word":"東京","count":1}]}
+2026-12-11T21:25:41.721Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Resultado obtenido: {"words":3,"characters":17,"frequencies":[{"word":"árbol","count":2},{"word":"東京","count":1}]}
+2026-12-11T21:25:41.721Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Entrada recibida: "SI sí"
+2026-12-11T21:25:41.721Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Resultado esperado: [{"word":"si","count":1},{"word":"sí","count":1}]
+2026-12-11T21:25:41.721Z [DATOS  ] [unit | WF-03 | intento 1 | trabajador 0] Resultado obtenido: [{"word":"si","count":1},{"word":"sí","count":1}]

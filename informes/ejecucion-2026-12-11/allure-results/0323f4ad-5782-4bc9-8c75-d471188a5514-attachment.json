@@ -1,0 +1,69 @@
+{
+  "title": "WC-02 — Ordenar las tres palabras más frecuentes por repeticiones",
+  "area": "WordCounter — Web",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:45.904Z",
+    "Inicio Colombia": "11/12/2026, 4:25:45 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "chromium",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "https://wordcounter.net/",
+    "Navegador": "Chromium 151.0.7922.34",
+    "Viewport": "1440 × 900",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Comprobar palabras y caracteres",
+      "input": {
+        "texto": "apple apple apple apple banana banana banana cherry cherry"
+      },
+      "expected": {
+        "palabras": "9",
+        "caracteres": "58"
+      },
+      "actual": {
+        "palabras": "9",
+        "caracteres": "58"
+      },
+      "status": "aprobado"
+    },
+    {
+      "label": "Comparar el ranking de palabras y repeticiones",
+      "input": {
+        "texto": "apple apple apple apple banana banana banana cherry cherry"
+      },
+      "expected": [
+        {
+          "word": "apple",
+          "occurrences": 4
+        },
+        {
+          "word": "banana",
+          "occurrences": 3
+        },
+        {
+          "word": "cherry",
+          "occurrences": 2
+        }
+      ],
+      "actual": [
+        {
+          "word": "apple",
+          "occurrences": 4
+        },
+        {
+          "word": "banana",
+          "occurrences": 3
+        },
+        {
+          "word": "cherry",
+          "occurrences": 2
+        }
+      ],
+      "status": "aprobado"
+    }
+  ]
+}

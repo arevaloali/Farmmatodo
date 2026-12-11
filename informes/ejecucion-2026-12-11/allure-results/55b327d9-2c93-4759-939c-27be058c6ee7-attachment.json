@@ -1,0 +1,144 @@
+{
+  "title": "WF-01 — Reproducir el ejemplo de 14 palabras y 99 caracteres",
+  "area": "Contador — Dominio",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:41.697Z",
+    "Inicio Colombia": "11/12/2026, 4:25:41 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "unit",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "No aplica: prueba local",
+    "Navegador": "No aplica: prueba local",
+    "Viewport": "No aplica: prueba local",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Verificar el contenido del archivo de ejemplo",
+      "input": {
+        "archivo": "fixtures/text/example.txt"
+      },
+      "expected": "farmatodo farmatodo farmatodo farmatodo farmatodo cuida cuida tu salud\nfarmatodo cuida toda tu salud",
+      "actual": "farmatodo farmatodo farmatodo farmatodo farmatodo cuida cuida tu salud\nfarmatodo cuida toda tu salud",
+      "status": "aprobado"
+    },
+    {
+      "label": "Contar el texto del ejemplo",
+      "input": "farmatodo farmatodo farmatodo farmatodo farmatodo cuida cuida tu salud\nfarmatodo cuida toda tu salud",
+      "expected": {
+        "words": 14,
+        "characters": 99,
+        "frequencies": [
+          {
+            "word": "farmatodo",
+            "count": 6
+          },
+          {
+            "word": "cuida",
+            "count": 3
+          },
+          {
+            "word": "salud",
+            "count": 2
+          },
+          {
+            "word": "tu",
+            "count": 2
+          },
+          {
+            "word": "toda",
+            "count": 1
+          }
+        ]
+      },
+      "actual": {
+        "words": 14,
+        "characters": 99,
+        "frequencies": [
+          {
+            "word": "farmatodo",
+            "count": 6
+          },
+          {
+            "word": "cuida",
+            "count": 3
+          },
+          {
+            "word": "salud",
+            "count": 2
+          },
+          {
+            "word": "tu",
+            "count": 2
+          },
+          {
+            "word": "toda",
+            "count": 1
+          }
+        ]
+      },
+      "status": "aprobado"
+    },
+    {
+      "label": "Contar el archivo de ejemplo",
+      "input": {
+        "archivo": "fixtures/text/example.txt"
+      },
+      "expected": {
+        "words": 14,
+        "characters": 99,
+        "frequencies": [
+          {
+            "word": "farmatodo",
+            "count": 6
+          },
+          {
+            "word": "cuida",
+            "count": 3
+          },
+          {
+            "word": "salud",
+            "count": 2
+          },
+          {
+            "word": "tu",
+            "count": 2
+          },
+          {
+            "word": "toda",
+            "count": 1
+          }
+        ]
+      },
+      "actual": {
+        "words": 14,
+        "characters": 99,
+        "frequencies": [
+          {
+            "word": "farmatodo",
+            "count": 6
+          },
+          {
+            "word": "cuida",
+            "count": 3
+          },
+          {
+            "word": "salud",
+            "count": 2
+          },
+          {
+            "word": "tu",
+            "count": 2
+          },
+          {
+            "word": "toda",
+            "count": 1
+          }
+        ]
+      },
+      "status": "aprobado"
+    }
+  ]
+}

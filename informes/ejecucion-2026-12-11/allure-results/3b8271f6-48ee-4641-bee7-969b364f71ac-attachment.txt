@@ -1,0 +1,11 @@
+2026-12-11T21:25:55.729Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"farmatodo"}
+2026-12-11T21:25:55.779Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:25:55.779Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Entrada recibida: {"texto":"farmatodo"}
+2026-12-11T21:25:55.779Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"1","caracteres":"9"}
+2026-12-11T21:25:57.657Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"1","caracteres":"9"}
+2026-12-11T21:25:57.657Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1878 ms)
+2026-12-11T21:25:57.657Z [PASO   ] [chromium | WC-05 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:25:57.657Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Entrada recibida: {"texto":"farmatodo"}
+2026-12-11T21:25:57.657Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Resultado esperado: [{"word":"farmatodo","occurrences":1}]
+2026-12-11T21:25:57.693Z [DATOS  ] [chromium | WC-05 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"farmatodo","occurrences":1}]
+2026-12-11T21:25:57.694Z [OK     ] [chromium | WC-05 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (36 ms)

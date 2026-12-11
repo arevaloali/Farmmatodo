@@ -1,0 +1,69 @@
+{
+  "title": "WC-12 — Seleccionar las tres palabras principales entre cinco palabras distintas",
+  "area": "WordCounter — Web",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:26:12.616Z",
+    "Inicio Colombia": "11/12/2026, 4:26:12 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "chromium",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "https://wordcounter.net/",
+    "Navegador": "Chromium 151.0.7922.34",
+    "Viewport": "1440 × 900",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Comprobar palabras y caracteres",
+      "input": {
+        "texto": "apple apple apple apple apple banana banana banana banana cherry cherry cherry mango mango kiwi"
+      },
+      "expected": {
+        "palabras": "15",
+        "caracteres": "95"
+      },
+      "actual": {
+        "palabras": "15",
+        "caracteres": "95"
+      },
+      "status": "aprobado"
+    },
+    {
+      "label": "Comparar el ranking de palabras y repeticiones",
+      "input": {
+        "texto": "apple apple apple apple apple banana banana banana banana cherry cherry cherry mango mango kiwi"
+      },
+      "expected": [
+        {
+          "word": "apple",
+          "occurrences": 5
+        },
+        {
+          "word": "banana",
+          "occurrences": 4
+        },
+        {
+          "word": "cherry",
+          "occurrences": 3
+        }
+      ],
+      "actual": [
+        {
+          "word": "apple",
+          "occurrences": 5
+        },
+        {
+          "word": "banana",
+          "occurrences": 4
+        },
+        {
+          "word": "cherry",
+          "occurrences": 3
+        }
+      ],
+      "status": "aprobado"
+    }
+  ]
+}

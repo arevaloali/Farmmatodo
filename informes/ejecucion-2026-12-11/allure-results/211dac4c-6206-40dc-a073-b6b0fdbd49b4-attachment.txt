@@ -1,0 +1,3 @@
+2026-12-11T21:25:41.741Z [DATOS  ] [unit | WF-05 | intento 1 | trabajador 0] Entrada recibida: "uno\rdos\ntres\r\nuno"
+2026-12-11T21:25:41.741Z [DATOS  ] [unit | WF-05 | intento 1 | trabajador 0] Resultado esperado: {"words":4,"characters":13,"frequencies":[{"word":"uno","count":2},{"word":"dos","count":1},{"word":"tres","count":1}]}
+2026-12-11T21:25:41.741Z [DATOS  ] [unit | WF-05 | intento 1 | trabajador 0] Resultado obtenido: {"words":4,"characters":13,"frequencies":[{"word":"uno","count":2},{"word":"dos","count":1},{"word":"tres","count":1}]}

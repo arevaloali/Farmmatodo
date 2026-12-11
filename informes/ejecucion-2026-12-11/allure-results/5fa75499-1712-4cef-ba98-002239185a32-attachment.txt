@@ -1,0 +1,3 @@
+2026-12-11T21:25:42.236Z [DATOS  ] [integration | WF-09 | intento 1 | trabajador 1] Entrada recibida: {"archivo":"fixtures/text/does-not-exist.txt"}
+2026-12-11T21:25:42.236Z [DATOS  ] [integration | WF-09 | intento 1 | trabajador 1] Resultado esperado: {"codigoSalida":1,"salida":"","errorProceso":null,"error":"Debe contener «No se pudo leer el archivo UTF-8:» y «ENOENT»; no se exige una ruta absoluta fija."}
+2026-12-11T21:25:42.276Z [DATOS  ] [integration | WF-09 | intento 1 | trabajador 1] Resultado obtenido: {"codigoSalida":1,"salida":"","error":"No se pudo leer el archivo UTF-8: ENOENT: no such file or directory, open '/Users/alixarevalo/BTC_YOUTUBE/farmatodo-entrega/fixtures/text/does-not-exist.txt'\n","errorProceso":null}

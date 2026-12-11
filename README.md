@@ -55,6 +55,8 @@ Para n caracteres y u palabras distintas, el recorrido cuesta O(n) y la ordenaci
 
 ## Resultados y evidencias
 
+Los [informes de la ejecución entregada](informes/README.md) incluyen Allure, matriz de requisitos, hallazgos, evidencias y trazas de terminal. Descarga o clona el repositorio y abre `informes/ejecucion-2026-12-11/LEEME.html` para revisar el paquete en el navegador.
+
 Cada ejecución conserva su resumen y su auditoría en un directorio propio. La página LEEME.html del paquete enlaza los resultados, la matriz de requisitos y las evidencias de esa ejecución.
 
 Los casos muestran entrada, esperado y obtenido. Cuando hay diferencias, se indica el campo y se marca la fila. Los adjuntos HTML y JSON conservan los datos; las capturas y trazas se guardan al fallar. La auditoría compara casos, proyectos, intentos, errores y archivos mediante SHA-256.

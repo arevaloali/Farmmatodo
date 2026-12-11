@@ -8,4 +8,4 @@ Los hallazgos exploratorios corresponden al 11 de diciembre de 2026. Incluyen vi
 
 La validación documentada es local y reproducible con los comandos del README. No se atribuye una revisión humana independiente ni se presenta una autoevaluación como certificación.
 
-Los reportes, trazas de Playwright, logs y carpetas generadas no se versionan. El repositorio contiene únicamente código, configuración, instrucciones y evidencias necesarias para los informes de la prueba.
+La carpeta `informes/ejecucion-2026-12-11` conserva el paquete de resultados de referencia de esta entrega, con Allure, registros y evidencias. Las nuevas ejecuciones se generan en `reports/`. El repositorio incluye código, configuración, instrucciones y los informes solicitados.

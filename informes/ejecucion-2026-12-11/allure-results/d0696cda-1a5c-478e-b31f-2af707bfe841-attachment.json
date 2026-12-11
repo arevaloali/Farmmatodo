@@ -1,0 +1,69 @@
+{
+  "title": "WC-11 — Excluir palabras comunes de la densidad sin excluirlas del total",
+  "area": "WordCounter — Web",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:26:09.836Z",
+    "Inicio Colombia": "11/12/2026, 4:26:09 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "chromium",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "https://wordcounter.net/",
+    "Navegador": "Chromium 151.0.7922.34",
+    "Viewport": "1440 × 900",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Comprobar palabras y caracteres",
+      "input": {
+        "texto": "the the the the apple apple apple banana banana cherry"
+      },
+      "expected": {
+        "palabras": "10",
+        "caracteres": "54"
+      },
+      "actual": {
+        "palabras": "10",
+        "caracteres": "54"
+      },
+      "status": "aprobado"
+    },
+    {
+      "label": "Comparar el ranking de palabras y repeticiones",
+      "input": {
+        "texto": "the the the the apple apple apple banana banana cherry"
+      },
+      "expected": [
+        {
+          "word": "apple",
+          "occurrences": 3
+        },
+        {
+          "word": "banana",
+          "occurrences": 2
+        },
+        {
+          "word": "cherry",
+          "occurrences": 1
+        }
+      ],
+      "actual": [
+        {
+          "word": "apple",
+          "occurrences": 3
+        },
+        {
+          "word": "banana",
+          "occurrences": 2
+        },
+        {
+          "word": "cherry",
+          "occurrences": 1
+        }
+      ],
+      "status": "aprobado"
+    }
+  ]
+}

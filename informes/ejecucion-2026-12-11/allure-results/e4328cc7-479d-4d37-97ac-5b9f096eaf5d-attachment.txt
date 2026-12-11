@@ -1,0 +1,11 @@
+2026-12-11T21:26:07.815Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Entrada del escenario: {"texto":"café café café árbol árbol limón"}
+2026-12-11T21:26:07.833Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:26:07.833Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Entrada recibida: {"texto":"café café café árbol árbol limón"}
+2026-12-11T21:26:07.833Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"6","caracteres":"32"}
+2026-12-11T21:26:09.713Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"6","caracteres":"32"}
+2026-12-11T21:26:09.713Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1880 ms)
+2026-12-11T21:26:09.714Z [PASO   ] [chromium | WC-10 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones
+2026-12-11T21:26:09.714Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Entrada recibida: {"texto":"café café café árbol árbol limón"}
+2026-12-11T21:26:09.714Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Resultado esperado: [{"word":"café","occurrences":3},{"word":"árbol","occurrences":2},{"word":"limón","occurrences":1}]
+2026-12-11T21:26:09.774Z [DATOS  ] [chromium | WC-10 | intento 1 | trabajador 2] Resultado obtenido: [{"word":"café","occurrences":3},{"word":"árbol","occurrences":2},{"word":"limón","occurrences":1}]
+2026-12-11T21:26:09.774Z [OK     ] [chromium | WC-10 | intento 1 | trabajador 2] Comparar el ranking de palabras y repeticiones (61 ms)

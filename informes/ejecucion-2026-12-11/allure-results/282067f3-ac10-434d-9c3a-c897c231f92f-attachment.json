@@ -1,0 +1,61 @@
+{
+  "title": "WC-06 — Sustituir las estadísticas anteriores al reemplazar el texto",
+  "area": "WordCounter — Web",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:57.752Z",
+    "Inicio Colombia": "11/12/2026, 4:25:57 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "chromium",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "https://wordcounter.net/",
+    "Navegador": "Chromium 151.0.7922.34",
+    "Viewport": "1440 × 900",
+    "Estado de ejecución": "passed"
+  },
+  "comparisons": [
+    {
+      "label": "Comprobar palabras y caracteres",
+      "input": {
+        "operacion": "Reemplazar",
+        "anterior": {
+          "texto": "apple apple banana"
+        },
+        "texto": "cherry"
+      },
+      "expected": {
+        "palabras": "1",
+        "caracteres": "6"
+      },
+      "actual": {
+        "palabras": "1",
+        "caracteres": "6"
+      },
+      "status": "aprobado"
+    },
+    {
+      "label": "Comparar el ranking de palabras y repeticiones",
+      "input": {
+        "operacion": "Reemplazar",
+        "anterior": {
+          "texto": "apple apple banana"
+        },
+        "texto": "cherry"
+      },
+      "expected": [
+        {
+          "word": "cherry",
+          "occurrences": 1
+        }
+      ],
+      "actual": [
+        {
+          "word": "cherry",
+          "occurrences": 1
+        }
+      ],
+      "status": "aprobado"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "CONTROL-02 — Timeout (fallo deliberado)",
+  "area": "Control offline — Fallos intencionales",
+  "context": {
+    "Inicio UTC": "2026-12-11T21:25:44.872Z",
+    "Inicio Colombia": "11/12/2026, 4:25:44 p. m. COT",
+    "Zona horaria": "America/Bogota (UTC-05:00)",
+    "Node": "v24.24.0",
+    "Sistema operativo": "darwin 24.6.0",
+    "Proyecto": "control",
+    "Revisión del código": "No disponible: proyecto sin repositorio Git",
+    "URL": "about:blank (contenido offline)",
+    "Navegador": "Chromium 151.0.7922.34",
+    "Viewport": "1440 × 900",
+    "Estado de ejecución": "timedOut"
+  },
+  "comparisons": []
+}

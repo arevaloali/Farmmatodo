@@ -1,0 +1,11 @@
+2026-12-11T21:25:43.913Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Entrada del escenario: {"texto":""}
+2026-12-11T21:25:43.947Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Comprobar palabras y caracteres
+2026-12-11T21:25:43.947Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Entrada recibida: {"texto":""}
+2026-12-11T21:25:43.947Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Resultado esperado: {"palabras":"0","caracteres":"0"}
+2026-12-11T21:25:45.834Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Resultado obtenido: {"palabras":"0","caracteres":"0"}
+2026-12-11T21:25:45.834Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Comprobar palabras y caracteres (1887 ms)
+2026-12-11T21:25:45.835Z [PASO   ] [chromium | WC-01 | intento 1 | trabajador 2] Comprobar densidad vacía
+2026-12-11T21:25:45.835Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Entrada recibida: {"texto":""}
+2026-12-11T21:25:45.835Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Resultado esperado: []
+2026-12-11T21:25:45.851Z [DATOS  ] [chromium | WC-01 | intento 1 | trabajador 2] Resultado obtenido: []
+2026-12-11T21:25:45.851Z [OK     ] [chromium | WC-01 | intento 1 | trabajador 2] Comprobar densidad vacía (16 ms)
