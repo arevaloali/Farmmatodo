@@ -20,7 +20,7 @@
     "test:failure-paths": "node --import tsx scripts/verify-failure-paths.ts"
   },
   "devDependencies": {
-    "@playwright/test": "1.62.0",
+    "@playwright/test": "1.65.2",
     "@types/node": "^22.15.0",
     "allure": "3.34.1",
     "allure-js-commons": "3.16.0",
