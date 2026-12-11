@@ -1,0 +1,17 @@
+{
+  "url": "https://www.farmatodo.com.co/",
+  "social": [
+    {
+      "id": "big-card-login-google",
+      "html": "<button _ngcontent-app-root-c53=\"\" type=\"button\" class=\"app-button banner-btn-social google social btn\" id=\"big-card-login-google\" data-cuf=\"\"><!----><span _ngcontent-app-root-c53=\"\" class=\"icon-google icon-social\"></span><!----><!----><!----><span _ngcontent-app-root-c53=\"\" class=\"title\"></span><!----><!----><!----><app-spinner _ngcontent-app-root-c53=\"\" _nghost-app-root-c52=\"\"><!----></app-spinner></button>"
+    },
+    {
+      "id": "big-card-login-apple",
+      "html": "<button _ngcontent-app-root-c53=\"\" type=\"button\" class=\"app-button apple banner-btn-social social btn\" id=\"big-card-login-apple\" data-cuf=\"\"><!----><!----><span _ngcontent-app-root-c53=\"\" class=\"icon-apple icon-social\"></span><!----><!----><span _ngcontent-app-root-c53=\"\" class=\"title\"></span><!----><!----><!----><app-spinner _ngcontent-app-root-c53=\"\" _nghost-app-root-c52=\"\"><!----></app-spinner></button>"
+    }
+  ],
+  "add": [
+    "<button _ngcontent-app-root-c53=\"\" type=\"button\" class=\"app-button app-button__icon-plus main btn app-button__flash-offer app-button__flash-offer--new-band\" id=\"add-product-button-1035471\" data-cuf=\"1035471\"><!----><img _ngcontent-app-root-c105=\"\" src=\"/assets/svg/sdf-icon-plus.svg\" alt=\"detail\" id=\"icon-detail-marketplace\" class=\"icon-plus\"><!----><!----><!----><app-spinner _ngcontent-app-root-c53=\"\" _nghost-app-root-c52=\"\"><!----></app-spinner></button>",
+    "<button _ngcontent-app-root-c53=\"\" type=\"button\" class=\"app-button app-button__icon-plus main btn app-button__flash-offer app-button__flash-offer--new-band\" id=\"add-product-button-1050639\" data-cuf=\"1050639\"><!----><img _ngcontent-app-root-c105=\"\" src=\"/assets/svg/sdf-icon-plus.svg\" alt=\"detail\" id=\"icon-detail-marketplace\" class=\"icon-plus\"><!----><!----><!----><app-spinner _ngcontent-app-root-c53=\"\" _nghost-app-root-c52=\"\"><!----></app-spinner></button>"
+  ]
+}

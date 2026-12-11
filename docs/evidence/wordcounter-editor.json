@@ -1,0 +1,7 @@
+{
+  "html": "<textarea placeholder=\"Start typing, or copy and paste your document here...\" data-tr-detail=\"start_typing_or_copy_and_paste_your_document_here\" class=\"form-control table-data finalResult textarea_revision processed\" style=\"resize: none; overflow: hidden; height: 266px; min-height: 250px; font-family: Arial;\" rows=\"12\" id=\"box\"></textarea>",
+  "labels": [],
+  "ariaLabel": null,
+  "ariaLabelledby": null,
+  "placeholder": "Start typing, or copy and paste your document here..."
+}

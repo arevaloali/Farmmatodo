@@ -1,0 +1,26 @@
+[
+  {
+    "tag": "IMG",
+    "role": null,
+    "tabindex": null,
+    "html": "<img _ngcontent-app-root-c59=\"\" alt=\"Icono de Carrito\" src=\"./assets/svg/carrito-dark-blue.svg\">"
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "tabindex": "0",
+    "html": "<div _ngcontent-app-root-c59=\"\" routerlink=\"/carrito\" id=\"nav-bar-cart-redirect\" class=\"cont-cart-navbar\" tabindex=\"0\"><img _ngcontent-app-root-c59=\"\" alt=\"Icono de Carrito\" src=\"./assets/svg/carrito-dark-blue.svg\"><!----></div>"
+  },
+  {
+    "tag": "APP-CART",
+    "role": null,
+    "tabindex": null,
+    "html": "<app-cart _ngcontent-app-root-c74=\"\" _nghost-app-root-c59=\"\"><div _ngcontent-app-root-c59=\"\" routerlink=\"/carrito\" id=\"nav-bar-cart-redirect\" class=\"cont-cart-navbar\" tabindex=\"0\"><img _ngcontent-app-root-c59=\"\" alt=\"Icono de Carrito\" src=\"./assets/svg/carrito-dark-blue.svg\"><!----></div><!----></app-cart>"
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "tabindex": null,
+    "html": "<div _ngcontent-app-root-c74=\"\" class=\"col-sm-2 col-md-2 p-0\"><!----><app-cart _ngcontent-app-root-c74=\"\" _nghost-app-root-c59=\"\"><div _ngcontent-app-root-c59=\"\" routerlink=\"/carrito\" id=\"nav-bar-cart-redirect\" class=\"cont-cart-navbar\" tabindex=\"0\"><img _ngcontent-app-root-c59=\"\" alt=\"Icono de Carrito\" src=\"./assets/svg/carrito-dark-blue.svg\"><!----></div><!----></app-cart><!----></div>"
+  }
+]
