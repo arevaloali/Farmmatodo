@@ -24,7 +24,7 @@
     "@types/node": "^22.15.0",
     "allure": "3.34.1",
     "allure-js-commons": "3.16.0",
-    "allure-playwright": "3.16.0",
+    "allure-playwright": "3.17.0",
     "playwright-bdd": "9.2.1",
     "prettier": "3.8.1",
     "tsx": "^4.19.4",
